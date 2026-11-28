@@ -1767,7 +1767,7 @@ const lessons = [
               <div style="margin-top:5px;">Damit: Neutronen = A − Z = 23 − 11 = <strong>12</strong>.</div>
             </div>
           </div>
-          <p>· Die Elektronen verteilen sich auf <strong>Hauptenergiestufen</strong> (auch Schalen genannt). Jede Stufe fasst nur begrenzt viele: 1. Stufe max. 2, 2. Stufe max. 8, 3. Stufe max. 8 (vereinfacht). Die Periodennummer gibt an, wie viele Stufen besetzt sind (Periode 3 → drei besetzte Stufen n = 1, 2, 3).</p>
+          <p>· Die Elektronen verteilen sich auf <strong>Hauptenergiestufen</strong>. Jede Stufe fasst nur begrenzt viele: 1. Stufe max. 2, 2. Stufe max. 8, 3. Stufe max. 8 (vereinfacht). Die Periodennummer gibt an, wie viele Stufen besetzt sind (Periode 3 → drei besetzte Stufen n = 1, 2, 3).</p>
           <p>· Die Elektronen auf der <strong>äußersten</strong> besetzten Stufe heißen <strong>Valenzelektronen</strong> (= Außenelektronen). Bei Hauptgruppen-Elementen gilt die einfache Regel: <strong>römische Hauptgruppennummer = Anzahl der Valenzelektronen</strong>. Diese Valenzelektronen bestimmen das chemische Verhalten, <em>deshalb</em> reagieren Elemente derselben Hauptgruppe ähnlich (das beobachtete Muster aus Lektion 2).</p>`,
    questions:[
      {type:'input-num',text:'Wie viele <strong>Protonen</strong> hat ein Fluor-Atom?',correct:9,
@@ -2343,7 +2343,7 @@ const trainingLesson = {
           <p>· Das Training zählt <strong>nicht</strong> in den Abschlussbericht, es ist nur zum Üben.</p>`,
   questions: []
 };
-const TRAIN_POOL = [3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];  // Hauptgruppen, vereinfachtes Schalenmodell 2/8/8 gilt
+const TRAIN_POOL = [3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];  // Hauptgruppen, vereinfachtes Energiestufenmodell 2/8/8 gilt
 function romanHG(g){ const m={1:'I',2:'II',13:'III',14:'IV',15:'V',16:'VI',17:'VII',18:'VIII'}; return m[g]||''; }
 function valenceForGroup(g){ return g === 1 ? 1 : g === 2 ? 2 : g - 10; }  // 1,2,13..18 → 1,2,3..8
 function buildTrainingQuestions(n) {
@@ -2409,22 +2409,22 @@ function renderTrainingDone() {
 }
 
 // ============================================================================
-// SCHALEN- & IONEN-TRAINING (optional): generierte Übungsrunde zu Schalen-
-// besetzung (Lektion 3) und Ionenladung (Lektion 5). Zählt wie das Atombau-
+// ENERGIESTUFEN- & IONEN-TRAINING (optional): generierte Übungsrunde zur Besetzung
+// der Energiestufen (Lektion 3) und Ionenladung (Lektion 5). Zählt wie das Atombau-
 // Training NICHT in den Abschlussbericht. Die Musterlösungen werden aus der
 // Elementtabelle berechnet, nie aus dem Bauplan der Aufgabe angenommen.
 // ============================================================================
 const training2Lesson = {
   id: 'training2',
-  title: 'Schalen- & Ionen-Training',
-  subtitle: 'Optional: Schalenbesetzung angeben und Ionenladung vorhersagen',
+  title: 'Energiestufen- & Ionen-Training',
+  subtitle: 'Optional: Besetzung der Energiestufen angeben und Ionenladung vorhersagen',
   intro: `<p>Freiwillige Übungsrunde: <strong>6 Aufgaben</strong> zur Verteilung der Elektronen auf die Energiestufen und zur Ionenladung.</p>
           <p>· Jede Runde würfelt neue Elemente, du kannst sie beliebig oft wiederholen.</p>
           <p>· Nutze bei Bedarf das Mini-PSE unten oder den PSE-Tab.</p>
           <p>· Das Training zählt <strong>nicht</strong> in den Abschlussbericht, es ist nur zum Üben.</p>`,
   questions: []
 };
-// Schalenbesetzung im vereinfachten Modell 2/8/8/2 (gilt für Z <= 20)
+// Besetzung der Energiestufen im vereinfachten Modell 2/8/8/2 (gilt für Z <= 20)
 function shellOccupancy(z) {
   const caps = [2, 8, 8, 2];
   const occ = [];
@@ -2597,7 +2597,7 @@ function renderLessonsGrid() {
   // abgeschlossen ist oder der Einstufungstest bestanden wurde.
   const trainingCards = [
     { title: 'Atombau-Training', desc: 'Protonen, Neutronen, Elektronen und Valenzelektronen sicher bestimmen', unlocked: getLessonStatus(3) === 'done' || !!progress.placementPassed, start: startTraining, lockHint: 'Ab Abschluss von Lektion 3' },
-    { title: 'Schalen- & Ionen-Training', desc: 'Schalenbesetzung angeben und Ionenladung vorhersagen', unlocked: getLessonStatus(5) === 'done' || !!progress.placementPassed, start: startTraining2, lockHint: 'Ab Abschluss von Lektion 5' }
+    { title: 'Energiestufen- & Ionen-Training', desc: 'Besetzung der Energiestufen angeben und Ionenladung vorhersagen', unlocked: getLessonStatus(5) === 'done' || !!progress.placementPassed, start: startTraining2, lockHint: 'Ab Abschluss von Lektion 5' }
   ];
   trainingCards.forEach(t => {
     const card = document.createElement('div');
@@ -2762,7 +2762,7 @@ function handleInputAnswer(q) {
       const nrm = normAnswer(v);
       if (nrm === nv) return true;
       // Tippfehler-Toleranz (Distanz 1) nur für reine Namen: mind. 5 Zeichen, keine Ziffern.
-      // Symbole und Zahlenangaben (Ionen, Schalenbesetzungen) bleiben exakt.
+      // Symbole und Zahlenangaben (Ionen, Besetzungen der Energiestufen) bleiben exakt.
       return nrm.length >= 5 && !/\d/.test(nrm) && levenshtein(nrm, nv) === 1;
     });
   }
@@ -2943,7 +2943,7 @@ function renderLessonDone() {
 
   // Nach Lektion 3 (Atombau) bzw. Lektion 5 (Ionen) das passende Übungsmodul anbieten
   const trainBtnHTML = currentLesson.id === 3 ? `<button id="startTrainingBtn">🔁 Atombau-Training</button>`
-                     : currentLesson.id === 5 ? `<button id="startTraining2Btn">🔁 Schalen- & Ionen-Training</button>` : '';
+                     : currentLesson.id === 5 ? `<button id="startTraining2Btn">🔁 Energiestufen- & Ionen-Training</button>` : '';
 
   // Selbsteinschätzung: Regler + optionale Notiz, wandert mit dem Ergebnis-Code zur Lehrkraft
   const confWords = {1:'sehr unsicher', 2:'eher unsicher', 3:'teils-teils', 4:'ziemlich sicher', 5:'sehr sicher'};
@@ -3102,7 +3102,7 @@ function renderFinalReport() {
       <strong>💡 Schwerpunkt zum Üben: Lektion ${weakest.id}, ${weakest.title} (${weakest.pct} %)</strong>
       <p>${lessonTips[weakest.id] || ''}</p>
       ${weakest.id === 3 ? '<button class="lesson-bar-redo" id="reportTraining">🔁 Atombau-Training starten</button>' : ''}
-      ${weakest.id === 5 ? '<button class="lesson-bar-redo" id="reportTraining2">🔁 Schalen- & Ionen-Training starten</button>' : ''}
+      ${weakest.id === 5 ? '<button class="lesson-bar-redo" id="reportTraining2">🔁 Energiestufen- & Ionen-Training starten</button>' : ''}
     </div>` : '';
 
   // Kompetenz-Feinauswertung: schwächste Teilkompetenzen quer über alle Lektionen
