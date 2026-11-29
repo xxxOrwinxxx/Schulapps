@@ -129,12 +129,25 @@ a.textknopf{display:flex;align-items:center;justify-content:center;text-decorati
 .ruhig{text-align:center;margin-top:16px}
 .zweit{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:var(--fl);
   color:var(--akzent);text-decoration:none;font-weight:600}
+/* Operatoren: unterstrichen plus Symbol, nie nur Farbe */
+.op{font:inherit;color:inherit;background:none;border:none;padding:2px 1px;margin:0;cursor:pointer;
+  text-decoration:underline dotted var(--akzent);text-decoration-thickness:2px;text-underline-offset:3px}
+.op::after{content:"\00a0ⓘ";color:var(--akzent);font-size:.85em}
+.op:focus-visible{outline:2px solid var(--akzent);outline-offset:2px;border-radius:4px}
+.op-hinter{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.op-blatt{background:var(--fl);color:var(--text);width:100%;max-width:640px;max-height:80vh;overflow:auto;
+  border-radius:18px 18px 0 0;padding:16px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.op-blatt h2{margin:0 0 2px;font-size:1.3em}
+.op-blatt .art{margin:0 0 10px;color:var(--leise);font-size:.9em}
+.op-blatt .bsp{background:var(--akzent-hell);border-radius:10px;padding:8px 12px}
+.op-blatt .zu{width:100%;min-height:48px;margin-top:14px;border-radius:14px;border:none;background:var(--akzent);color:var(--akzent-text);font:inherit;font-weight:600}
 </style>
 </head>
 <body>
 <main id="app"><p>Karten werden geladen …</p></main>
 <noscript><p>Bitte JavaScript einschalten, sonst lassen sich die Karten nicht anzeigen.</p></noscript>
 <script src="daten.js"></script>
+<script src="operatoren.js"></script>
 <script>
 "use strict";
 const D = window.KARTEN;
@@ -179,12 +192,76 @@ const lbKurz = lb => (lb.titel.match(/^LB\d+/) || [lb.titel])[0];
 const hash = () => location.hash.slice(1);
 const mischen = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+// ------------------------------------------------------------ Operatoren markieren (Liste zentral in operatoren.js)
+const OPS = window.OPERATOREN || [];
+const opWoerter = [];  // [wort, vorsilbe|null, index], Einträge mit Vorsilbe zuerst prüfen
+OPS.forEach((o, i) => o.woerter.forEach(([w, v]) => opWoerter.push([w, v || null, i])));
+opWoerter.sort((a, b) => (b[1] ? 1 : 0) - (a[1] ? 1 : 0));
+const opRe = OPS.length ? new RegExp("(?<![\\p{L}])(" + [...new Set(opWoerter.map(x => x[0]))]
+  .map(w => "[" + w[0] + w[0].toLowerCase() + "]" + w.slice(1)).join("|") + ")(?= Sie(?![\\p{L}]))", "gu") : null;
+function opFinde(wort, rest) {  // rest: Text nach „Sie“ bis Satzende
+  const satz = rest.split(/[.!?;:]/)[0];
+  for (const [w, v, i] of opWoerter) {
+    if (w.toLowerCase() !== wort.toLowerCase()) continue;
+    if (!v) return i;
+    if (new RegExp("(^|\\s)" + v + "(?=\\s*$|\\s*[,)]|\\s+(und|oder|sowie)\\s)", "u").test(satz)) return i;
+  }
+  return -1;
+}
+function markiereOperatoren(wurzel) {
+  if (!opRe) return;
+  for (const box of wurzel.querySelectorAll(".auftrag,.hinten,.nachschlag")) {
+    const knoten = [], gang = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+    while (gang.nextNode()) if (!gang.currentNode.parentElement.closest("button,a,label,.op")) knoten.push(gang.currentNode);
+    const ganz = knoten.map(n => n.nodeValue).join("");
+    let pos = 0;
+    for (const n of knoten) {
+      const s = n.nodeValue, start = pos; pos += s.length;
+      const treffer = [];
+      for (const m of s.matchAll(opRe)) {
+        const i = opFinde(m[1], ganz.slice(start + m.index + m[1].length + 4, start + m.index + 400));
+        if (i >= 0) treffer.push([m.index, m[1], i]);
+      }
+      if (!treffer.length) continue;
+      const frag = document.createDocumentFragment();
+      let ab = 0;
+      for (const [at, w, i] of treffer) {
+        frag.append(s.slice(ab, at));
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "op"; b.dataset.op = i; b.textContent = w;
+        b.setAttribute("aria-label", `${w}: Was heißt das? Erklärung öffnen`);
+        frag.append(b);
+        ab = at + w.length;
+      }
+      frag.append(s.slice(ab));
+      n.replaceWith(frag);
+    }
+  }
+}
+function zeigeOperator(i, ausloeser) {
+  const o = OPS[i];
+  const h = document.createElement("div");
+  h.className = "op-hinter";
+  h.innerHTML = `<div class="op-blatt" role="dialog" aria-modal="true" aria-labelledby="op-titel">` +
+    `<h2 id="op-titel">${esc(o.name)}</h2><p class="art">Operator: sagt Ihnen, was Sie tun sollen</p>` +
+    `<p>${esc(o.text)}</p>` + (o.beispiel ? `<p class="bsp"><strong>Beispiel:</strong> ${esc(o.beispiel)}</p>` : "") +
+    `<button type="button" class="zu">Verstanden, schließen</button></div>`;
+  const zu = () => { h.remove(); document.removeEventListener("keydown", taste); ausloeser?.focus(); };
+  const taste = e => { if (e.key === "Escape") zu(); };
+  h.addEventListener("click", e => { if (e.target === h || e.target.closest(".zu")) zu(); });
+  document.addEventListener("keydown", taste);
+  document.body.appendChild(h);
+  h.querySelector(".zu").focus();
+}
+document.addEventListener("click", ev => { const b = ev.target.closest("button.op"); if (b) zeigeOperator(+b.dataset.op, b); });
+
 function zeige(kopfOrt, zurueck, inhalt, leiste) {
   const m = meldung ? `<p class="meldung" role="status">${meldung}</p>` : "";
   meldung = "";
   leisteKlick = null;
   app.innerHTML = `<header>${zurueck !== null ? `<a class="zurueck" href="#${zurueck}" data-zurueck="${zurueck}" aria-label="Zurück">‹</a>` : ""}` +
     `<span class="ort">${kopfOrt}</span></header>` + m + inhalt;
+  markiereOperatoren(app);
   setzeLeiste(leiste);
   window.scrollTo(0, 0);
 }

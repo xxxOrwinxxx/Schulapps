@@ -1,11 +1,11 @@
 // Offline-Fallback: immer zuerst das Netz (ohne Browser-Zwischenspeicher, damit geänderte Karten sofort
 // ankommen), sonst der eigene Speicher. Neuer Name bei Formatwechsel, alte Speicher räumt activate weg.
-const CACHE = "karten-v3";
+const CACHE = "karten-v4";
 // Gerüst und Daten gleich beim ersten Besuch speichern, damit die Karten auch ohne WLAN aufgehen;
 // Bilder kommen erst in den Speicher, wenn sie einmal angesehen wurden.
 self.addEventListener("install", e => e.waitUntil(
   caches.open(CACHE)
-    .then(c => c.addAll(["./", "index.html", "daten.js", "manifest.webmanifest"].map(u => new Request(u, {cache: "reload"}))))
+    .then(c => c.addAll(["./", "index.html", "daten.js", "operatoren.js", "manifest.webmanifest"].map(u => new Request(u, {cache: "reload"}))))
     .catch(() => {})
     .then(() => self.skipWaiting())
 ));
