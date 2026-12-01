@@ -138,6 +138,18 @@ a.sprung{font-weight:700}
 .optionen li.gewaehlt .mark{color:var(--warn)}
 .optionen .otext{flex:1;min-width:0}
 .teil{display:block}
+/* Teilfragen (Lehrkraft 01.12.2026): je Teilaufgabe eine eigene Auswahl, keine fertigen Kombinationen */
+.tfrage{margin:0 0 14px}
+.tkopf{margin:0 0 6px;font-size:16px}
+.tkopf b{font-weight:800}
+.zeile.wahl::after{content:none}
+.zeile.wahl[aria-checked="true"]{background:var(--akzent-hell);box-shadow:inset 4px 0 0 var(--akzent)}
+.zeile.wahl[aria-checked="true"] .sym{background:var(--akzent);box-shadow:none}
+.zeile.wahl[aria-checked="true"] .sym::before{content:"✓"}
+.zeile.wahl[aria-checked="true"] .text::after{content:" (gewählt)";color:var(--leise);font-size:14px}
+.haupt[disabled]{opacity:.55}
+.tergebnis{margin:12px 0 0}
+.tergebnis .tkopf{margin:0 0 4px}
 .teil b,.ergebnis .denk b,.optionen b{display:inline;font-size:inherit;font-weight:700;color:inherit}
 
 /* Knöpfe stehen am Ende der Karte, nicht fest über dem Inhalt (S13, 01.12.2026: verdeckte die Lösung) */
@@ -541,6 +553,7 @@ function karteSeite(kid, key, teil) {
   }
   // Jede Wahl hat eine Folge: richtig → nächste Karte; falsch → korrigieren und Übungskarte jetzt;
   // offen → Frage notieren, mit Weg zur Klärung (Lehrkraft 22.11.2026)
+  let tz = null;  // laufende Teilauswahl {teile, wahl}
   const ueb1 = d => (d.uebung || []).find(n => ds.uebung.some(u => u.nr === n));
   // Kombinationsfragen: „Welche Kombination stimmt? (8.1 · 8.2 · 8.3)“ → je Teil eine Zeile mit Etikett
   const km = c.kontrolle && c.kontrolle.frage.match(/\s*\(([^()]*·[^()]*)\)\s*$/);
@@ -556,7 +569,7 @@ function karteSeite(kid, key, teil) {
     }).join("");
   }
   function optionenHtml(d) {  // alle Optionen nach der Antwort, richtige und eigene markiert (mit Wort, nicht nur Farbe)
-    if (!c.kontrolle || !d.wahl) return "";
+    if (!c.kontrolle || !c.kontrolle.optionen || !d.wahl) return "";
     // gleiche Reihenfolge wie bei der Frage (sonst springt die richtige nach oben und wirkt vorgegeben)
     const rang = t => { const i = (d.reihe || []).indexOf(t); return i < 0 ? 99 : i; };
     const liste = d.reihe ? c.kontrolle.optionen.slice().sort((x, y) => rang(x.text) - rang(y.text)) : c.kontrolle.optionen;
@@ -567,7 +580,37 @@ function karteSeite(kid, key, teil) {
       return `<li class="${cls}"><span class="mark">${mark}</span><span class="otext">${optHtml(o.text)}</span></li>`;
     }).join("") + `</ul>`;
   }
+  function teileHtml(d) {  // je Teil: richtig gewählt kurz, falsch gewählt mit allen Optionen, Denkfehler und Grund
+    return d.teile.map(t => {
+      if (t.ok) return `<div class="tergebnis"><ul class="optionen"><li class="richtig"><span class="mark">✓ ${esc(t.etikett)}: richtig</span>` +
+        `<span class="otext">${esc(t.wahl)}</span></li></ul></div>`;
+      const tdef = (c.kontrolle.teile || []).find(x => x.etikett === t.etikett);
+      const rang = x => { const i = (t.reihe || []).indexOf(x); return i < 0 ? 99 : i; };
+      const liste = tdef ? tdef.optionen.slice().sort((x, y) => rang(x.text) - rang(y.text)) : [];
+      return `<div class="tergebnis"><p class="tkopf"><b>✗ ${esc(t.etikett)}: falsch</b></p>` +
+        (t.fehler ? `<p class="denk"><b>Ihr Denkfehler:</b> ${esc(t.fehler)}</p>` : "") +
+        (t.tipp ? `<p class="denk"><b>Darum falsch:</b> ${esc(t.tipp)}</p>` : "") +
+        `<ul class="optionen" aria-label="Antwortmöglichkeiten ${esc(t.etikett)}">` + liste.map(o => {
+          const eigen = o.text === t.wahl;
+          const cls = o.richtig ? "richtig" : eigen ? "gewaehlt" : "";
+          const mark = o.richtig ? "✓ richtig" : eigen ? "✗ Ihre Wahl" : "";
+          return `<li class="${cls}"><span class="mark">${mark}</span><span class="otext">${esc(o.text)}</span></li>`;
+        }).join("") + `</ul></div>`;
+    }).join("");
+  }
   function ergebnisHtml(d) {
+    if (d.teile) {
+      const falsch = d.teile.filter(t => !t.ok);
+      if (!falsch.length) return `<div class="ergebnis ok" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><p class="urteil">Richtig</p>` +
+        `<p class="denk">Alle Teile stimmen. Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten.</p>${teileHtml(d)}</div></div>`;
+      const nrn = (d.uebung || []).filter(n => ds.uebung.some(u => u.nr === n));
+      const nachfragen = falsch.filter(t => !t.uebung).map(t => t.etikett);
+      return `<div class="ergebnis warn" role="status"><span class="sym warn" aria-hidden="true">✗</span><div class="text">` +
+        `<p class="urteil">Falsch bei ${esc(falsch.map(t => t.etikett).join(", "))}</p>${teileHtml(d)}` +
+        `<p class="denk">Korrigieren Sie in einer anderen Farbe.` +
+        (nrn.length ? ` Übungskarte ${nrn.join(" und ")} ${nrn.length > 1 ? "kommen" : "kommt"} in Ihren Übungsweg.` : "") +
+        (nachfragen.length ? ` Zu ${esc(nachfragen.join(", "))} fragen Sie bitte nach.` : "") + `</p></div></div>`;
+    }
     if (d.ok) return `<div class="ergebnis ok" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><p class="urteil">Richtig</p>` +
       `<p class="denk">${c.kontrolle ? "Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten." : "Weiter mit der nächsten Karte."}</p>${optionenHtml(d)}</div></div>`;
     const n = ueb1(d);
@@ -608,6 +651,45 @@ function karteSeite(kid, key, teil) {
       bestaetigt.add(id);
       if (art === "l" && c.kontrolle) return stufe(diagnose[id] ? "ergebnis" : "kontrolle");
       return stufe("auf");
+    } else if (s === "kontrolle" && c.kontrolle.teile) {
+      hinten.hidden = true;
+      const teile = c.kontrolle.teile.map(t => ({...t, opt: mischen(t.optionen)}));
+      tz = {teile, wahl: teile.map(() => null)};
+      mitte.innerHTML = `<section class="kontrolle"><div class="titel">Kontrollfrage</div><p class="frage">${esc(c.kontrolle.frage)}</p>` +
+        `<p class="leise">Wählen Sie bei jedem Teil, was in Ihren Unterlagen steht.</p>` +
+        teile.map((t, ti) => `<div class="tfrage" role="radiogroup" aria-label="${esc(t.etikett)}"><p class="tkopf"><b>${esc(t.etikett)}</b>${t.frage ? `: ${esc(t.frage)}` : ""}</p><ul class="liste">` +
+          t.opt.map((o, i) => `<li><button type="button" class="zeile wahl" role="radio" aria-checked="false" data-t="${ti}" data-o="${i}">` +
+            `<span class="sym offen" aria-hidden="true"></span><span class="text">${esc(o.text)}</span></button></li>`).join("") + `</ul></div>`).join("") + `</section>`;
+      const knopf = () => {
+        const offen = tz.wahl.filter(w => w === null).length;
+        const b = document.querySelector(".leiste [data-schritt=teilepruefen]");
+        if (!b) return;
+        b.disabled = offen > 0;
+        b.textContent = offen ? `Prüfen (noch ${offen} ${offen > 1 ? "Teile" : "Teil"} offen)` : "Prüfen";
+      };
+      mitte.onclick = ev => {
+        const b = ev.target.closest("[data-t]");
+        if (!b) return;
+        const ti = +b.dataset.t;
+        tz.wahl[ti] = +b.dataset.o;
+        mitte.querySelectorAll(`[data-t="${ti}"]`).forEach(x => x.setAttribute("aria-checked", String(x === b)));
+        knopf();
+      };
+      setzeLeiste(`<button type="button" class="haupt" data-schritt="teilepruefen" disabled>Prüfen</button>` +
+        `<button type="button" class="neben" data-schritt="zu">Zurück zur Aufgabe</button>`);
+      knopf();
+      mitte.scrollIntoView({block: "start", behavior: "smooth"});
+    } else if (s === "teilepruefen") {
+      if (!tz || tz.wahl.some(w => w === null)) return;
+      const erg = tz.teile.map((t, ti) => {
+        const o = t.opt[tz.wahl[ti]];
+        return {etikett: t.etikett, wahl: o.text, ok: o.richtig === true, fehler: o.fehler, tipp: o.tipp, uebung: o.uebung, reihe: t.opt.map(x => x.text)};
+      });
+      const falsch = erg.filter(t => !t.ok);
+      tz = null;
+      diagnostiziere(falsch.length
+        ? {ok: false, fehler: falsch.map(t => t.fehler).join("; "), uebung: [...new Set(falsch.map(t => t.uebung).filter(n => n))], wahl: erg.map(t => t.wahl).join(" · "), teile: erg}
+        : {ok: true, wahl: erg.map(t => t.wahl).join(" · "), teile: erg});
     } else if (s === "kontrolle") {
       hinten.hidden = true;
       const opt = mischen(c.kontrolle.optionen);

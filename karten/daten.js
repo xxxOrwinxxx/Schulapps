@@ -667,23 +667,79 @@ window.KARTEN = {
 "vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 8.1 bis 8.3 je genau ein Kreuz.</span></label></div>",
 "hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">8.1</div><p>☐ Nur mit genau diesem Code entstehen Proteine, die funktionieren.</p><p><strong>☒</strong> Sie haben den Code von gemeinsamen Vorfahren geerbt.</p><p>☐ Der Code ist in jeder Linie unabhängig gleich entstanden.</p></div>\n<p>Sie haben den Code von gemeinsamen Vorfahren geerbt. Der Code ist beliebig, ein anderer ginge auch (DS7); unabhängig wäre kaum zweimal derselbe entstanden.</p>\n<p>8.2 a analog · b homolog.</p>\n<div class=\"kasten geloest\"><div class=\"klabel\">8.3</div><p>☐ Die meisten Fachleute halten sie für richtig.</p><p>☐ Viele Beobachtungen haben sie endgültig bewiesen.</p><p><strong>☒</strong> Aus ihr folgt eine Vorhersage, die scheitern kann.</p></div>\n<p>Aus ihr folgt eine Vorhersage, die scheitern kann. Zustimmung vieler Fachleute macht keine Hypothese, und endgültig bewiesen wird in den Naturwissenschaften nichts.</p>\n<p>Wenn falsch: bei 8.2 nach 8.8 Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a>, bei 8.3 nach 8.8 Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u3\">3</a>, bei 8.1 nachfragen. Jetzt weiter mit S. 2.</p>",
 "kontrolle": {
-"frage": "Welche Kombination stimmt? (8.1 · 8.2 · 8.3)",
+"frage": "Was haben Sie angekreuzt?",
+"teile": [
+{
+"etikett": "8.1",
 "optionen": [
 {
-"text": "Code von gemeinsamen Vorfahren geerbt · a analog, b homolog · Aus ihr folgt eine Vorhersage, die scheitern kann",
+"text": "Nur mit genau diesem Code entstehen Proteine, die funktionieren.",
+"fehler": "Code für notwendig gehalten",
+"tipp": "Der Code ist beliebig, ein anderer ginge auch (DS 7). Gleich ist er, weil er geerbt ist."
+},
+{
+"text": "Sie haben den Code von gemeinsamen Vorfahren geerbt.",
 "richtig": true
 },
 {
-"text": "Code von gemeinsamen Vorfahren geerbt · a homolog, b homolog · Viele Beobachtungen haben sie endgültig bewiesen",
-"fehler": "Ähnlich gebaut heißt immer homolog",
-"tipp": "a ist analog: ähnlich gebaut, aber unabhängig entstanden. Und endgültig bewiesen wird nichts, eine Hypothese muss scheitern können.",
+"text": "Der Code ist in jeder Linie unabhängig gleich entstanden.",
+"fehler": "Code unabhängig gleich entstanden",
+"tipp": "Unabhängig wäre kaum zweimal derselbe beliebige Code entstanden. Gleich ist er, weil er geerbt ist."
+}
+]
+},
+{
+"etikett": "8.2 a",
+"optionen": [
+{
+"text": "homolog",
+"fehler": "Ähnliche Form heißt immer homolog",
+"tipp": "Die Grabschaufeln sehen ähnlich aus und erfüllen dieselbe Funktion, haben aber verschiedene Baupläne (Chitin, Knochen) und sind unabhängig entstanden: analog.",
 "uebung": 1
 },
 {
-"text": "Nur mit genau diesem Code entstehen funktionierende Proteine · a analog, b homolog · Viele Beobachtungen haben sie endgültig bewiesen",
-"fehler": "Hypothesen gelten als endgültig bewiesen",
-"tipp": "Endgültig bewiesen wird nichts, eine Hypothese muss scheitern können. Und der Code ist beliebig: Gleich ist er, weil er geerbt ist.",
+"text": "analog",
+"richtig": true
+}
+],
+"frage": "Grabschaufeln von Maulwurf und Maulwurfsgrille"
+},
+{
+"etikett": "8.2 b",
+"optionen": [
+{
+"text": "homolog",
+"richtig": true
+},
+{
+"text": "analog",
+"fehler": "Verschiedene Funktion heißt analog",
+"tipp": "Flosse und Arm haben denselben Knochenbauplan vom gemeinsamen Vorfahren: homolog, auch bei anderer Funktion.",
+"uebung": 1
+}
+],
+"frage": "Vorderflosse des Wals und Arm des Menschen"
+},
+{
+"etikett": "8.3",
+"optionen": [
+{
+"text": "Die meisten Fachleute halten sie für richtig.",
+"fehler": "Zustimmung macht eine Hypothese",
+"tipp": "Zustimmung vieler Fachleute macht keine Hypothese. Eine Hypothese muss eine Vorhersage liefern, die scheitern kann.",
 "uebung": 3
+},
+{
+"text": "Viele Beobachtungen haben sie endgültig bewiesen.",
+"fehler": "Hypothesen gelten als endgültig bewiesen",
+"tipp": "Endgültig bewiesen wird in den Naturwissenschaften nichts. Eine Hypothese muss an einer Vorhersage scheitern können.",
+"uebung": 3
+},
+{
+"text": "Aus ihr folgt eine Vorhersage, die scheitern kann.",
+"richtig": true
+}
+]
 }
 ]
 }
@@ -721,23 +777,49 @@ window.KARTEN = {
 "vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich beantworte alle drei Prüffragen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Urteil stützt sich auf die Prüffragen, nicht auf die Zahl der Funde.</span></label></div>",
 "hinten": "<div class=\"tab\"><table><tr><th><strong>Schritt</strong></th><th><strong>Lösung</strong></th></tr><tr><td>1 Befund</td><td>Doppelrolle im Sprungbein, wie nur Paarhufer sie haben.</td></tr><tr><td>2 Konvergenz ausgeschlossen?</td><td>Ja: Paarhufer leben ganz verschieden, schnelle Läufer wie Pferde haben keine Doppelrolle.</td></tr><tr><td>3 Unabhängige Belege?</td><td>Ja: Das Erbgut zeigt auch auf Paarhufer.</td></tr><tr><td>4 Vorhersage bestätigt?</td><td>Ja: Aus dem Erbgut vorhergesagt, 2001 zweimal gefunden.</td></tr><tr><td>5 Urteil</td><td>Verlässlich: alle drei Prüffragen erfüllt; Wale stammen von Paarhufern ab.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Zähne gibt es viele, Sprungbeine nur wenige, das ist zu wenig. · Das stimmt nicht, weil Belege gewichtet und nicht gezählt werden. · Fachlich gilt: Ein Beleg, der alle Prüffragen besteht, wiegt mehr als viele Funde, die Konvergenz erklären kann.</p></div>\n<p>Zurück zu 8.4: Recht hatte das Erbgut; auch „keinem von beiden“ war 1995 gut begründet. Die Zähne waren nur ein Hinweis; das Sprungbein bestätigte die Vorhersage aus dem Erbgut. Vergleichen Sie mit Ihrer Vorhersage.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a>, dann weiter.</p>",
 "kontrolle": {
-"frage": "Wie verlässlich ist das Sprungbein, und wer hatte recht? (8.6 · 8.4)",
+"frage": "Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "8.6",
 "optionen": [
 {
-"text": "Verlässlich: alle drei Prüffragen erfüllt · Recht hatte das Erbgut",
+"text": "Verlässlich: alle drei Prüffragen erfüllt.",
 "richtig": true
 },
 {
-"text": "Wenig verlässlich: zu wenige Sprungbeine gefunden · Recht hatten die Zähne",
+"text": "Wenig verlässlich: zu wenige Sprungbeine gefunden.",
 "fehler": "Belege gezählt statt gewichtet",
-"tipp": "Belege werden gewichtet, nicht gezählt. Das Sprungbein besteht alle drei Prüffragen, die Zähne keine.",
+"tipp": "Belege werden gewichtet, nicht gezählt. Das Sprungbein besteht alle drei Prüffragen.",
 "uebung": 1
 },
 {
-"text": "Verlässlich, weil es ähnlich aussieht · Beide hatten gleich recht",
+"text": "Verlässlich, weil es ähnlich aussieht.",
 "fehler": "Ähnlichkeit allein gilt als Beleg",
-"tipp": "Ähnlichkeit allein ist nur ein Hinweis; erst die drei Prüffragen machen das Sprungbein verlässlich. Die Zähne erklärt Konvergenz, recht hatte das Erbgut.",
+"tipp": "Ähnlichkeit allein ist nur ein Hinweis. Verlässlich wird das Sprungbein erst durch die drei Prüffragen.",
 "uebung": 1
+}
+],
+"frage": "Urteil über das Sprungbein"
+},
+{
+"etikett": "8.4",
+"optionen": [
+{
+"text": "die Zähne",
+"fehler": "Zähne trotz Konvergenz für Beleg gehalten",
+"tipp": "Die Zähne kann Konvergenz erklären. Das Sprungbein bestätigte die Vorhersage aus dem Erbgut."
+},
+{
+"text": "das Erbgut",
+"richtig": true
+},
+{
+"text": "keins von beiden",
+"fehler": "Unentschieden trotz Bestätigung",
+"tipp": "1995 war „keinem von beiden“ gut begründet. Heute hat das Sprungbein die Vorhersage aus dem Erbgut bestätigt."
+}
+],
+"frage": "Wer hatte nach dem Sprungbein-Fund recht? (Ihr Eintrag in zweiter Farbe)"
 }
 ]
 }
@@ -748,23 +830,51 @@ window.KARTEN = {
 "vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>a) Drei Gruppen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>b) Ich nenne das Aussterben der Linien und eine Ursache dafür.</span></label></div>",
 "hinten": "<p>a) Rinder, Flusspferde und heutige Wale.</p>\n<p>b) Ihre Linien sind ausgestorben (†); nur eine Linie führt bis zu den heutigen Walen. Aussterben ist der Normalfall: Die Umwelt ändert sich, und Linien, deren Merkmale nicht mehr passen, enden; über 99 von 100 Arten sind ausgestorben, deshalb überleben Zwischenformen fast nie bis heute.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Pakicetus ist der direkte Vorfahr der heutigen Wale, aus ihm wurden sie. · Das stimmt nicht: Pakicetus steht als Seitenast mit †, seine Linie endete; die Wale gingen aus verwandten Populationen hervor. · Fachlich gilt: Die meisten Linien sterben aus, nur wenige führen bis heute.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u2\">2</a>, dann weiter.</p>",
 "kontrolle": {
-"frage": "Wal-Stammbaum: Welche Kombination stimmt? (a · b)",
+"frage": "Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "8.7 a",
 "optionen": [
 {
-"text": "Rinder, Flusspferde und heutige Wale · Ihre Linien sind ausgestorben",
+"text": "Rinder, Flusspferde und heutige Wale",
 "richtig": true
 },
 {
-"text": "Rinder, Flusspferde und heutige Wale · Sie wurden zu den heutigen Walen",
-"fehler": "Seitenast für Vorfahr der Wale gehalten",
-"tipp": "Die Seitenäste mit † enden. Nur eine Linie führt bis zu den heutigen Walen.",
+"text": "Pakicetus, Flusspferde und heutige Wale",
+"fehler": "Fossile Seitenäste als lebend gezählt",
+"tipp": "Pakicetus steht im Stammbaum mit †: Seine Linie ist ausgestorben.",
 "uebung": 2
 },
 {
-"text": "Pakicetus, Flusspferde und heutige Wale · Sie wurden zu den heutigen Walen",
-"fehler": "Fossile Seitenäste als lebend gezählt",
-"tipp": "Pakicetus endet mit †: Seine Linie ist ausgestorben. Er ist ein Seitenast, nicht der Vorfahr der heutigen Wale.",
+"text": "Rinder, Pakicetus und Rodhocetus",
+"fehler": "Mehrere Seitenäste als lebend gezählt",
+"tipp": "Pakicetus und Rodhocetus stehen mit †: Ihre Linien sind ausgestorben.",
 "uebung": 2
+}
+],
+"frage": "Gruppen, die heute leben"
+},
+{
+"etikett": "8.7 b",
+"optionen": [
+{
+"text": "Ihre Linien sind ausgestorben.",
+"richtig": true
+},
+{
+"text": "Aus ihnen wurden die heutigen Wale.",
+"fehler": "Seitenast für Vorfahr der Wale gehalten",
+"tipp": "Pakicetus, Ambulocetus und Rodhocetus enden mit †: Ihre Linien sind ausgestorben. Sie sind Seitenäste, nicht die Vorfahren der heutigen Wale.",
+"uebung": 2
+},
+{
+"text": "Sie lebten nur im Wasser, dort findet man keine Knochen.",
+"fehler": "Fehlende Funde statt Aussterben",
+"tipp": "Man kennt ja ihre Fossilien. Dass es sie heute nicht mehr gibt, liegt am Aussterben ihrer Linien.",
+"uebung": 2
+}
+],
+"frage": "Grund für „nur als Fossilien bekannt“"
 }
 ]
 }
@@ -781,23 +891,62 @@ window.KARTEN = {
 "vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>8.9: genau ein Kreuz in a) und eines in b).</span></label><label class=\"haken\"><input type=\"checkbox\"><span>8.10: Mehrere Antworten gelten. Ich nenne die Prüffragen und die Belege für Paarhufer und sage, warum die Zähne nicht zählen.</span></label></div>",
 "hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">8.9</div><p>☐ A Fledermäuse und Zahnwale sind näher miteinander verwandt als gedacht.</p><p><strong>☒</strong> B Das ähnliche Prestin ist in beiden Linien unabhängig entstanden.</p><p>☐ C Das Prestin-Gen wurde von einer Fledermaus auf einen Wal übertragen.</p><p>☐ D Der Ultraschall hat das Prestin beider Tiere gleich verändert.</p><p>b) Kreuzen Sie den entscheidenden Grund an (genau ein Kreuz):</p><p><strong>☒</strong> 1 Viele andere Gene und Fossilien zeigen, dass beide nur entfernt verwandt sind.</p><p>☐ 2 Beide brauchten für die Echoortung dasselbe Prestin und bildeten es deshalb.</p><p>☐ 3 Ein ähnliches Protein zeigt immer, dass zwei Arten eng miteinander verwandt sind.</p><p>☐ 4 Prestin kommt nur bei Tieren vor, die ihre Beute mit Ultraschall orten.</p></div>\n<p>a) B · b) Grund 1. A und Grund 3 halten Ähnlichkeit für Verwandtschaft; viele andere Gene und Fossilien zeigen das Gegenteil, also Konvergenz. Grund 2 unterstellt eine Absicht. C: Eine solche Übertragung ist nicht belegt. D: Ultraschall verändert keine Gene. Grund 4: Prestin haben alle Säugetiere.</p>\n<p>8.10 Tragfähig ist zum Beispiel: Wir prüfen jeden Beleg: Ist eine Ähnlichkeit nicht durch Konvergenz erklärbar, zeigen unabhängige Belege dasselbe und wurde eine Vorhersage bestätigt, ist er verlässlich; so zeigen Erbgut und Sprungbein gemeinsam, dass Wale von Paarhufern abstammen. Die Zähne dagegen kann Konvergenz erklären.</p>\n<p>Wenn falsch: Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a> (8.9) oder Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u3\">3</a> (8.10).</p>",
 "kontrolle": {
-"frage": "Prestin (8.9): Welche Kombination stimmt? (a · b)",
+"frage": "Was haben Sie bei 8.9 angekreuzt?",
+"teile": [
+{
+"etikett": "8.9 a",
 "optionen": [
 {
-"text": "B: das ähnliche Prestin unabhängig entstanden · Grund 1: andere Gene und Fossilien zeigen entfernte Verwandtschaft",
+"text": "A Fledermäuse und Zahnwale sind näher miteinander verwandt als gedacht.",
+"fehler": "Ähnliches Protein heißt nahe Verwandtschaft",
+"tipp": "Viele andere Gene und Fossilien zeigen, dass beide nur entfernt verwandt sind. Ähnliches Prestin ist hier Konvergenz.",
+"uebung": 1
+},
+{
+"text": "B Das ähnliche Prestin ist in beiden Linien unabhängig entstanden.",
 "richtig": true
 },
 {
-"text": "A: näher verwandt als gedacht · Grund 3: ähnliches Protein zeigt enge Verwandtschaft",
-"fehler": "Ähnliches Protein heißt nahe Verwandtschaft",
-"tipp": "Viele andere Gene und Fossilien zeigen: Beide sind nur entfernt verwandt. Das ähnliche Prestin ist Konvergenz.",
+"text": "C Das Prestin-Gen wurde von einer Fledermaus auf einen Wal übertragen.",
+"fehler": "Genübertragung zwischen Arten angenommen",
+"tipp": "Eine solche Übertragung ist nicht belegt. Das ähnliche Prestin ist unabhängig entstanden.",
 "uebung": 1
 },
 {
-"text": "B: das ähnliche Prestin unabhängig entstanden · Grund 2: beide brauchten es und bildeten es deshalb",
-"fehler": "Merkmal entsteht, weil es gebraucht wird",
-"tipp": "Grund 2 unterstellt eine Absicht. Merkmale entstehen nicht, weil sie gebraucht werden.",
+"text": "D Der Ultraschall hat das Prestin beider Tiere gleich verändert.",
+"fehler": "Umwelt verändert Gene gezielt",
+"tipp": "Ultraschall verändert keine Gene. Varianten entstehen zufällig, Selektion macht passende häufiger.",
 "uebung": 1
+}
+]
+},
+{
+"etikett": "8.9 b",
+"optionen": [
+{
+"text": "1 Viele andere Gene und Fossilien zeigen, dass beide nur entfernt verwandt sind.",
+"richtig": true
+},
+{
+"text": "2 Beide brauchten für die Echoortung dasselbe Prestin und bildeten es deshalb.",
+"fehler": "Merkmal entsteht, weil es gebraucht wird",
+"tipp": "Ein Merkmal entsteht nicht, weil es gebraucht wird. Zufällige Varianten, die bei der Echoortung Vorteile brachten, wurden durch Selektion häufiger.",
+"uebung": 1
+},
+{
+"text": "3 Ein ähnliches Protein zeigt immer, dass zwei Arten eng miteinander verwandt sind.",
+"fehler": "Ähnlichkeit für Verwandtschaft gehalten",
+"tipp": "Ähnlichkeit kann durch Konvergenz entstehen. Viele andere Gene und Fossilien zeigen hier entfernte Verwandtschaft.",
+"uebung": 1
+},
+{
+"text": "4 Prestin kommt nur bei Tieren vor, die ihre Beute mit Ultraschall orten.",
+"fehler": "Prestin für ein Sonderprotein gehalten",
+"tipp": "Prestin haben alle Säugetiere. Entscheidend ist, was andere Gene und Fossilien über die Verwandtschaft zeigen.",
+"uebung": 1
+}
+],
+"frage": "Der entscheidende Grund"
 }
 ]
 }
