@@ -96,8 +96,22 @@ details.lb>summary{font-weight:600;padding:12px 0;cursor:pointer;min-height:48px
 .haken input{width:24px;height:24px;margin-top:2px;flex:none;accent-color:var(--akzent)}
 .tab{overflow-x:auto;margin:10px 0}
 .tab table{border-collapse:collapse;width:100%;font-size:15px}
-.tab th,.tab td{border:1px solid var(--linie);padding:6px;vertical-align:top;text-align:left;overflow-wrap:break-word;hyphens:auto}
+/* Keine automatische Silbentrennung: am Handy zerlegte sie Wörter mitten im Wort (S13, 01.12.2026) */
+.tab th,.tab td{border:1px solid var(--linie);padding:6px;vertical-align:top;text-align:left;overflow-wrap:break-word;hyphens:manual}
 .tab th{background:var(--bg)}
+/* Tabellen ab drei Spalten am Handy als Zeilenkarten: erste Spalte als Überschrift, die übrigen mit ihrem Spaltenkopf */
+@media (max-width:560px){
+  .tab.stapel table,.tab.stapel tbody,.tab.stapel tr,.tab.stapel td{display:block;width:100%}
+  .tab.stapel tr:first-child{display:none}
+  .tab.stapel tr{border:1px solid var(--linie);border-radius:10px;margin:0 0 8px;padding:6px 10px}
+  .tab.stapel td{border:none;padding:2px 0}
+  .tab.stapel td:first-child{font-weight:700}
+  .tab.stapel td[data-kopf]:not(:first-child)::before{content:attr(data-kopf) ": ";color:var(--leise);font-size:14px;font-weight:600}
+}
+/* Farbe trägt mit, nie allein: jede Fläche hat zusätzlich ihr Etikett mit Symbol */
+.hinten{border-left:5px solid var(--akzent)}
+.kasten.fehler{border-left:5px solid var(--warn)}
+.wennfalsch{display:none}  /* die App führt selbst zur Übungskarte; die Zeile gilt für den Papierkartensatz */
 img{max-width:100%;height:auto;display:block;margin:10px auto;background:#fff;border-radius:6px}
 a.sprung{font-weight:700}
 
@@ -109,10 +123,25 @@ a.sprung{font-weight:700}
 .ergebnis b{display:block;font-size:18px}
 .ergebnis p{margin:4px 0 0}
 .ergebnis.warn b{color:var(--warn)}
+.ergebnis.ok{background:var(--akzent-hell);border-left:5px solid var(--akzent)}
+.ergebnis.warn{background:var(--warn-hell);border-left:5px solid var(--warn)}
+.ergebnis .urteil{font-size:22px;font-weight:800;margin:0}
+.ergebnis .denk{margin:6px 0 0}
+/* Alle Optionen nach der Antwort: richtige mit ✓, eigene falsche mit ✗, jeweils mit Wort */
+.optionen{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.optionen li{display:block;background:var(--fl);border-radius:10px;padding:8px 10px;border:1.5px solid var(--linie)}
+.optionen li.richtig{border-color:var(--akzent)}
+.optionen li.gewaehlt{border-color:var(--warn)}
+.optionen .mark{display:block;font-weight:700;font-size:14px}
+.optionen .mark:empty{display:none}
+.optionen li.richtig .mark{color:var(--akzent)}
+.optionen li.gewaehlt .mark{color:var(--warn)}
+.optionen .otext{flex:1;min-width:0}
+.teil{display:block}
+.teil b,.ergebnis .denk b,.optionen b{display:inline;font-size:inherit;font-weight:700;color:inherit}
 
-/* Leiste unten in der Daumenzone: eine Haupthandlung */
-.leiste{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--linie);
-  padding:10px 16px calc(env(safe-area-inset-bottom,0) + 12px)}
+/* Knöpfe stehen am Ende der Karte, nicht fest über dem Inhalt (S13, 01.12.2026: verdeckte die Lösung) */
+.leiste{margin:18px 0 0;padding:12px 0 0;border-top:1px solid var(--linie)}
 .leiste .innen{max-width:640px;margin:0 auto;display:grid;gap:8px}
 .leiste p{margin:0 0 2px;font-weight:600}
 .haupt,.neben{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border-radius:14px;
@@ -262,22 +291,30 @@ function zeige(kopfOrt, zurueck, inhalt, leiste) {
   app.innerHTML = `<header>${zurueck !== null ? `<a class="zurueck" href="#${zurueck}" data-zurueck="${zurueck}" aria-label="Zurück">‹</a>` : ""}` +
     `<span class="ort">${kopfOrt}</span></header>` + m + inhalt;
   markiereOperatoren(app);
+  stapelTabellen(app);
   setzeLeiste(leiste);
   window.scrollTo(0, 0);
 }
+// Die Knöpfe stehen am Ende der Karte im Textfluss: man sieht sie erst, wenn man bis unten gelesen hat
 function setzeLeiste(html) {
   let l = document.querySelector(".leiste");
-  if (!html) { l?.remove(); document.body.style.paddingBottom = ""; return null; }
-  if (!l) { l = document.createElement("div"); l.className = "leiste"; l.innerHTML = `<div class="innen"></div>`; document.body.appendChild(l); }
+  if (!html) { l?.remove(); return null; }
+  if (!l) { l = document.createElement("div"); l.className = "leiste"; l.innerHTML = `<div class="innen"></div>`; }
+  app.appendChild(l);  // immer ans Ende, auch wenn darüber neuer Inhalt entstanden ist
   l.firstChild.innerHTML = html;
-  passeAbstand();
   return l.firstChild;
 }
-function passeAbstand() {  // Platz unten so groß wie die Leiste, damit sie nie das Ende verdeckt
-  const l = document.querySelector(".leiste");
-  document.body.style.paddingBottom = l ? (l.offsetHeight + 24) + "px" : "";
+function passeAbstand() {}
+// Tabellen ab drei Spalten bekommen Spaltenköpfe je Zelle, damit sie am Handy als Zeilenkarten lesbar sind
+function stapelTabellen(wurzel) {
+  for (const t of wurzel.querySelectorAll(".tab table")) {
+    const zeilen = [...t.rows];
+    if (!zeilen.length || zeilen[0].cells.length < 3) continue;
+    const kopf = [...zeilen[0].cells].map(z => z.textContent.trim());
+    for (const r of zeilen.slice(1)) [...r.cells].forEach((z, i) => { if (kopf[i]) z.dataset.kopf = kopf[i]; });
+    t.closest(".tab").classList.add("stapel");
+  }
 }
-if ("ResizeObserver" in window) new ResizeObserver(passeAbstand).observe(document.body);
 function umleiten(ziel, text) { meldung = text; location.replace("#" + ziel); }
 function fortschritt(anzahl, jetzt, fertig) {  // fertig(i) -> bool
   let s = "";
@@ -384,7 +421,7 @@ function dsSeite(kid, key) {
   const {loes, nach, ueb} = teile(ds);
   const ort = `${esc(k.name)} · ${esc(lbKurz(lb))} · DS ${ds.nr}`;
   let h = `<h1>${ds.titel ? esc(ds.titel) : "Doppelstunde " + ds.nr}</h1>` +
-    `<p class="leise">Antworten schreiben Sie in Ihre Unterlagen, nicht hier.</p>`;
+    `<p class="leise">Erst im Heft bearbeiten, dann hier prüfen. Korrigieren Sie in einer anderen Farbe.</p>`;
   if (loes.length) {
     h += `<h2>① Blatt prüfen</h2><ul class="liste">` + loes.map(y => {
       const id = `${key}/${y.teil}`, d = diagnose[id];
@@ -480,7 +517,9 @@ function karteSeite(kid, key, teil) {
       (c.stichwort ? `<p class="stichwort">Das üben Sie hier: ${c.stichwort}</p>` : "") +
       (abzweig(ds) ? `<a class="abzweig" href="${weiterZiel}">‹ ${weiterLabel} (Lösungskarten)</a>` : "");
   }
-  h += `<div class="auftrag">${c.vorn}</div><div id="mitte"></div>`;
+  // Der Satz „Erst fertig bearbeiten …“ steht einmal in der Übersicht, nicht auf jeder Karte (S13: zu viel Text)
+  const vorn = String(c.vorn || "").replace(/^\s*<p><em>Erst fertig bearbeiten[\s\S]*?<\/em><\/p>/, "");
+  h += `<div class="auftrag">${vorn}</div><div id="mitte"></div>`;
   if (c.hinten) h += `<div class="hinten" id="loesung" hidden><div class="titel">Lösungsvorschlag</div>${c.hinten}</div>`;
   h += `<div id="unten"></div>`;
   zeige(ort, eltern, h, null);
@@ -488,8 +527,10 @@ function karteSeite(kid, key, teil) {
   const hinten = document.getElementById("loesung");
   // Ziele nur aus der Zeile „Wenn falsch: Übungskarte n“; Verweise im Lösungstext („warum: Übungskarte 4“)
   // sind Lesehinweise, keine Fehlerziele (Lehrkraft 22.11.2026)
-  const ziele = hinten ? [...new Set([...hinten.querySelectorAll("p")].filter(p => /^\s*Wenn falsch/.test(p.textContent)).flatMap(p => [...p.querySelectorAll("a.sprung")])
-    .map(a => +((a.getAttribute("href").match(/-u(\d+)$/) || [])[1])).filter(n => ds.uebung.some(u => u.nr === n)))] : [];
+  const wennFalsch = hinten ? [...hinten.querySelectorAll("p")].filter(p => /^\s*Wenn falsch/.test(p.textContent)) : [];
+  const ziele = [...new Set(wennFalsch.flatMap(p => [...p.querySelectorAll("a.sprung")])
+    .map(a => +((a.getAttribute("href").match(/-u(\d+)$/) || [])[1])).filter(n => ds.uebung.some(u => u.nr === n)))];
+  wennFalsch.forEach(p => p.classList.add("wennfalsch"));
   const stich = n => ohneTags(ds.uebung.find(u => u.nr === n)?.stichwort);
 
   function diagnostiziere(d) {
@@ -501,18 +542,41 @@ function karteSeite(kid, key, teil) {
   // Jede Wahl hat eine Folge: richtig → nächste Karte; falsch → korrigieren und Übungskarte jetzt;
   // offen → Frage notieren, mit Weg zur Klärung (Lehrkraft 22.11.2026)
   const ueb1 = d => (d.uebung || []).find(n => ds.uebung.some(u => u.nr === n));
+  // Kombinationsfragen: „Welche Kombination stimmt? (8.1 · 8.2 · 8.3)“ → je Teil eine Zeile mit Etikett
+  const km = c.kontrolle && c.kontrolle.frage.match(/\s*\(([^()]*·[^()]*)\)\s*$/);
+  const etiketten = km ? km[1].split("·").map(s => s.trim()) : null;
+  const frageText = c.kontrolle ? (km ? c.kontrolle.frage.slice(0, km.index) : c.kontrolle.frage) : "";
+  function optHtml(text) {
+    const t = String(text).split(" · ");
+    if (t.length < 2) return esc(text);
+    return t.map((s, i) => {
+      const e = etiketten && etiketten.length === t.length ? etiketten[i] : "";
+      const schon = e && new RegExp("^" + e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[):]").test(s);
+      return `<span class="teil">${e && !schon ? `<b>${esc(e)}:</b> ` : ""}${esc(s)}</span>`;
+    }).join("");
+  }
+  function optionenHtml(d) {  // alle Optionen nach der Antwort, richtige und eigene markiert (mit Wort, nicht nur Farbe)
+    if (!c.kontrolle || !d.wahl) return "";
+    return `<ul class="optionen" aria-label="Alle Antwortmöglichkeiten">` + c.kontrolle.optionen.map(o => {
+      const eigen = o.text === d.wahl;
+      const cls = o.richtig ? "richtig" : eigen ? "gewaehlt" : "";
+      const mark = o.richtig ? (eigen ? "✓ Ihre Wahl, richtig" : "✓ richtig") : eigen ? "✗ Ihre Wahl" : "";
+      return `<li class="${cls}"><span class="mark">${mark}</span><span class="otext">${optHtml(o.text)}</span></li>`;
+    }).join("") + `</ul>`;
+  }
   function ergebnisHtml(d) {
-    if (d.ok) return `<div class="ergebnis" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><b>Richtig</b>` +
-      `<p>${c.kontrolle ? "Vergleichen Sie trotzdem Ihre Begründung mit dem Lösungsvorschlag." : "Gut. Weiter geht es mit der nächsten Karte."}</p></div></div>`;
+    if (d.ok) return `<div class="ergebnis ok" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><p class="urteil">Richtig</p>` +
+      `<p class="denk">${c.kontrolle ? "Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten." : "Weiter mit der nächsten Karte."}</p>${optionenHtml(d)}</div></div>`;
     const n = ueb1(d);
-    if (d.offen) return `<div class="ergebnis warn" role="status"><span class="sym frage" aria-hidden="true">?</span><div class="text"><b>Offene Frage notiert</b>` +
-      `<p>Sie steht jetzt in der Übersicht der Doppelstunde unter „Ihre offenen Fragen“. So klären Sie sie:</p>${klaeren(d.nachbar)}` +
-      (n ? `<p>Übungskarte ${n} übt genau diese Stelle. Sie steht in Ihrem Übungsweg.</p>` : "") + `</div></div>`;
-    return `<div class="ergebnis warn" role="status"><span class="sym warn" aria-hidden="true">!</span><div class="text"><b>${esc(d.fehler || "Noch nicht richtig")}</b>` +
-      (d.wahl ? `<p>Sie haben gewählt: „${esc(d.wahl)}“</p>` : "") +
-      `<ol class="schritte"><li>Korrigieren Sie Ihre Antwort in einer anderen Farbe, so wie im Lösungsvorschlag.</li>` +
-      (n ? `<li>Üben Sie jetzt mit Übungskarte ${n}. Danach geht es ${liste[idx + 1] ? "mit Aufgabe " + esc(liste[idx + 1].c.kennung) : "mit Ihrem Übungsweg"} weiter.</li>`
-        : `<li>Lesen Sie den Lösungsvorschlag, bis Sie ihn ohne Hinsehen erklären können.</li>`) + `</ol></div></div>`;
+    if (d.offen) return `<div class="ergebnis warn" role="status"><span class="sym frage" aria-hidden="true">?</span><div class="text"><p class="urteil">Offene Frage notiert</p>` +
+      `<p class="denk">Sie steht in der Übersicht unter „Ihre offenen Fragen“. So klären Sie sie:</p>${klaeren(d.nachbar)}` +
+      (n ? `<p class="denk">Übungskarte ${n} übt genau diese Stelle. Sie steht in Ihrem Übungsweg.</p>` : "") + `</div></div>`;
+    const benannt = d.fehler && !/^(Nicht richtig|Noch nicht richtig)$/.test(d.fehler);
+    return `<div class="ergebnis warn" role="status"><span class="sym warn" aria-hidden="true">✗</span><div class="text"><p class="urteil">Falsch</p>` +
+      (benannt ? `<p class="denk"><b>Ihr Denkfehler:</b> ${esc(d.fehler)}</p>` : "") +
+      (d.tipp ? `<p class="denk"><b>Darum falsch:</b> ${esc(d.tipp)}</p>` : "") +
+      optionenHtml(d) +
+      `<p class="denk">Korrigieren Sie in einer anderen Farbe.${n ? ` Übungskarte ${n} kommt in Ihren Übungsweg.` : ""}</p></div></div>`;
   }
   function zurUebung(n) {  // Übungskarte jetzt; danach führt „weiter“ zurück in die Lösungskarten
     const u = `${key}/u${n}`;
@@ -544,15 +608,15 @@ function karteSeite(kid, key, teil) {
     } else if (s === "kontrolle") {
       hinten.hidden = true;
       const opt = mischen(c.kontrolle.optionen);
-      mitte.innerHTML = `<section class="kontrolle"><div class="titel">Kontrollfrage</div><p class="frage">${esc(c.kontrolle.frage)}</p>` +
-        `<p class="leise">Wählen Sie, was zu Ihrer Antwort passt. Danach sehen Sie die Lösung.</p><ul class="liste">` +
+      mitte.innerHTML = `<section class="kontrolle"><div class="titel">Kontrollfrage</div><p class="frage">${esc(frageText)}</p>` +
+        `<p class="leise">Was steht in Ihren Unterlagen?</p><ul class="liste">` +
         opt.map((o, i) => `<li><button type="button" class="zeile" data-opt="${i}"><span class="sym offen" aria-hidden="true"></span>` +
-          `<span class="text"><b>${esc(o.text)}</b></span></button></li>`).join("") + `</ul></section>`;
+          `<span class="text">${optHtml(o.text)}</span></button></li>`).join("") + `</ul></section>`;
       mitte.onclick = ev => {
         const b = ev.target.closest("[data-opt]");
         if (!b) return;
         const o = opt[+b.dataset.opt];
-        diagnostiziere(o.richtig ? {ok: true, wahl: o.text} : {ok: false, fehler: o.fehler, uebung: [o.uebung], wahl: o.text});
+        diagnostiziere(o.richtig ? {ok: true, wahl: o.text} : {ok: false, fehler: o.fehler, tipp: o.tipp, uebung: [o.uebung], wahl: o.text});
       };
       setzeLeiste(`<button type="button" class="neben" data-schritt="zu">Zurück zur Aufgabe</button>`);
       mitte.scrollIntoView({block: "start", behavior: "smooth"});
@@ -564,7 +628,7 @@ function karteSeite(kid, key, teil) {
         const z = [zeile("ok", `<span class="sym" aria-hidden="true">✓</span>`, "Stimmt", `Alles wie im Lösungsvorschlag. → ${weiterLabel}`)];
         for (const n of ziele) z.push(zeile("u" + n, `<span class="sym warn" aria-hidden="true">!</span>`,
           ziele.length > 1 ? `Nicht richtig bei: ${esc(stich(n) || "Übungskarte " + n)}` : "Nicht richtig",
-          `Korrigieren, dann gleich Übungskarte ${n}${ziele.length > 1 || !stich(n) ? "" : ": " + esc(stich(n))}`));
+          `Korrigieren; Übungskarte ${n} kommt in Ihren Übungsweg`));
         if (!ziele.length) z.push(zeile("falsch", `<span class="sym warn" aria-hidden="true">!</span>`, "Nicht richtig", "Korrigieren und verstehen, dann weiter"));
         z.push(zeile("unsicher", `<span class="sym frage" aria-hidden="true">?</span>`, "Unsicher, ob meine Antwort passt", "Mit einem zweiten Blick klären"));
         unten.innerHTML = `<section class="kontrolle"><p class="frage">Vergleichen Sie mit Ihrer Antwort. Was trifft zu?</p><ul class="liste">${z.join("")}</ul></section>`;
@@ -619,12 +683,11 @@ function karteSeite(kid, key, teil) {
       else if (d.offen) l = `<a class="haupt" href="${weiterZiel}">${weiterLabel}</a>` +
         (n ? `<button type="button" class="neben" data-schritt="uebung">Erst Übungskarte ${n}</button>` : "") +
         `<button type="button" class="textknopf" data-schritt="geklaert">Frage ist geklärt</button>`;
-      else if (n) l = `<button type="button" class="haupt" data-schritt="uebung">Korrigiert. Jetzt Übungskarte ${n}</button>` +
-        `<a class="neben" href="${weiterZiel}">Übungskarte später, erst ${weiterLabel.replace(/^Weiter mit /, "")}</a>` +
-        `<button type="button" class="textknopf" data-schritt="offen">Trotz Lösung unklar: als offene Frage notieren</button>`;
-      else l = `<a class="haupt" href="${weiterZiel}">Korrigiert und verstanden. ${weiterLabel}</a>` +
-        `<button type="button" class="textknopf" data-schritt="offen">Noch unklar: als offene Frage notieren</button>`;
-      setzeLeiste(l + `<button type="button" class="textknopf" data-schritt="neu">Diese Karte noch einmal</button>`);
+      // Zwei Wege statt vier (S13, 01.12.2026): weiter, oder Frage notieren. Die Übungskarte zum Fehler
+      // steht danach im Übungsweg, geübt wird nach dem Prüfen aller Aufgaben.
+      else l = `<a class="haupt" href="${weiterZiel}">Korrigiert. ${weiterLabel}</a>` +
+        `<button type="button" class="textknopf" data-schritt="offen">Trotz Lösung unklar: Frage notieren</button>`;
+      setzeLeiste(l);
       (c.kontrolle ? mitte : unten).scrollIntoView({block: "start", behavior: "smooth"});  // das Ergebnis, nicht die Lösung
     } else if (s === "nachwahl") {
       return stufe("auf");
