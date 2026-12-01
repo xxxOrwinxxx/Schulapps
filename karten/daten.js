@@ -674,15 +674,15 @@ window.KARTEN = {
 "richtig": true
 },
 {
-"text": "Code von gemeinsamen Vorfahren geerbt · a homolog, b homolog · Aus ihr folgt eine Vorhersage, die scheitern kann",
+"text": "Code von gemeinsamen Vorfahren geerbt · a homolog, b homolog · Viele Beobachtungen haben sie endgültig bewiesen",
 "fehler": "Ähnlich gebaut heißt immer homolog",
-"tipp": "Grabschaufeln von Maulwurf und Maulwurfsgrille sind ähnlich gebaut, aber unabhängig entstanden: analog.",
+"tipp": "a ist analog: ähnlich gebaut, aber unabhängig entstanden. Und endgültig bewiesen wird nichts, eine Hypothese muss scheitern können.",
 "uebung": 1
 },
 {
-"text": "Code von gemeinsamen Vorfahren geerbt · a analog, b homolog · Viele Beobachtungen haben sie endgültig bewiesen",
+"text": "Nur mit genau diesem Code entstehen funktionierende Proteine · a analog, b homolog · Viele Beobachtungen haben sie endgültig bewiesen",
 "fehler": "Hypothesen gelten als endgültig bewiesen",
-"tipp": "Endgültig bewiesen wird in den Naturwissenschaften nichts. Eine Hypothese muss an einer Vorhersage scheitern können.",
+"tipp": "Endgültig bewiesen wird nichts, eine Hypothese muss scheitern können. Und der Code ist beliebig: Gleich ist er, weil er geerbt ist.",
 "uebung": 3
 }
 ]
@@ -761,9 +761,9 @@ window.KARTEN = {
 "uebung": 2
 },
 {
-"text": "Pakicetus, Flusspferde und heutige Wale · Ihre Linien sind ausgestorben",
+"text": "Pakicetus, Flusspferde und heutige Wale · Sie wurden zu den heutigen Walen",
 "fehler": "Fossile Seitenäste als lebend gezählt",
-"tipp": "Pakicetus steht im Stammbaum mit †: Seine Linie ist ausgestorben.",
+"tipp": "Pakicetus endet mit †: Seine Linie ist ausgestorben. Er ist ein Seitenast, nicht der Vorfahr der heutigen Wale.",
 "uebung": 2
 }
 ]

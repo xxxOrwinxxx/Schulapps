@@ -557,7 +557,10 @@ function karteSeite(kid, key, teil) {
   }
   function optionenHtml(d) {  // alle Optionen nach der Antwort, richtige und eigene markiert (mit Wort, nicht nur Farbe)
     if (!c.kontrolle || !d.wahl) return "";
-    return `<ul class="optionen" aria-label="Alle Antwortmöglichkeiten">` + c.kontrolle.optionen.map(o => {
+    // gleiche Reihenfolge wie bei der Frage (sonst springt die richtige nach oben und wirkt vorgegeben)
+    const rang = t => { const i = (d.reihe || []).indexOf(t); return i < 0 ? 99 : i; };
+    const liste = d.reihe ? c.kontrolle.optionen.slice().sort((x, y) => rang(x.text) - rang(y.text)) : c.kontrolle.optionen;
+    return `<ul class="optionen" aria-label="Alle Antwortmöglichkeiten">` + liste.map(o => {
       const eigen = o.text === d.wahl;
       const cls = o.richtig ? "richtig" : eigen ? "gewaehlt" : "";
       const mark = o.richtig ? (eigen ? "✓ Ihre Wahl, richtig" : "✓ richtig") : eigen ? "✗ Ihre Wahl" : "";
@@ -616,7 +619,8 @@ function karteSeite(kid, key, teil) {
         const b = ev.target.closest("[data-opt]");
         if (!b) return;
         const o = opt[+b.dataset.opt];
-        diagnostiziere(o.richtig ? {ok: true, wahl: o.text} : {ok: false, fehler: o.fehler, tipp: o.tipp, uebung: [o.uebung], wahl: o.text});
+        const reihe = opt.map(x => x.text);
+        diagnostiziere(o.richtig ? {ok: true, wahl: o.text, reihe} : {ok: false, fehler: o.fehler, tipp: o.tipp, uebung: [o.uebung], wahl: o.text, reihe});
       };
       setzeLeiste(`<button type="button" class="neben" data-schritt="zu">Zurück zur Aufgabe</button>`);
       mitte.scrollIntoView({block: "start", behavior: "smooth"});
