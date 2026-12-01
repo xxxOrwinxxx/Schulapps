@@ -1,5 +1,5 @@
 window.KARTEN = {
-"stand": "2026-11-30",
+"stand": "2026-12-01",
 "lbs": [
 {
 "id": "b13lb2",
@@ -653,6 +653,194 @@ window.KARTEN = {
 "stichwort": "Transfer: Erbgut einer ausgestorbenen Art",
 "vorn": "<p>Aus Mammutknochen aus dem sibirischen Dauerfrostboden ließ sich das Erbgut der Mitochondrien lesen. Verglichen wurden 13 Gene (etwa 11 400 Basen, eigene Auszählung aus der Gendatenbank NCBI).</p>\n<div class=\"tab\"><table><tr><th><strong>Vergleich</strong></th><th><strong>Unterschiede (Basen)</strong></th></tr><tr><td>Mammut und Asiatischer Elefant</td><td>633</td></tr><tr><td>Mammut und Afrikanischer Elefant</td><td>666</td></tr><tr><td>Asiatischer und Afrikanischer Elefant</td><td>672</td></tr></table></div>\n<p>a) Leiten Sie ab, mit welchem heutigen Elefanten das Mammut näher verwandt ist.</p>\n<p>b) Beurteilen Sie, wie sicher dieser Schluss ist.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) begründe ich mit den Zahlen?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) beachte ich, wie dicht die Zahlen beieinander liegen?</span></label></div>",
 "hinten": "<p>a) Mit dem Asiatischen Elefanten: 633 Unterschiede gegen 666. Die Linien von Mammut und Asiatischem Elefant trennten sich also später als die vom Afrikanischen Elefanten.</p>\n<p>b) Nur ein Hinweis: Die Zahlen liegen dicht beieinander (etwa 5 % Abstand), und es sind nur Gene der Mitochondrien. Sicherer wird der Schluss mit Genen aus dem Zellkern; 2010 kam eine Forschungsgruppe damit zum selben Ergebnis.</p>"
+}
+]
+},
+{
+"nr": 8,
+"key": "b13lb2-ds8",
+"titel": "Woher wissen wir, von welchen Landtieren die Wale abstammen, obwohl es niemand beobachtet hat?",
+"loesung": [
+{
+"kennung": "8.1 bis 8.3",
+"stichwort": "Aus dem Kopf",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 8.1 bis 8.3 je genau ein Kreuz.</span></label></div>",
+"hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">8.1</div><p>☐ Nur mit genau diesem Code entstehen Proteine, die funktionieren.</p><p><strong>☒</strong> Sie haben den Code von gemeinsamen Vorfahren geerbt.</p><p>☐ Der Code ist in jeder Linie unabhängig gleich entstanden.</p></div>\n<p>Sie haben den Code von gemeinsamen Vorfahren geerbt. Der Code ist beliebig, ein anderer ginge auch (DS7); unabhängig wäre kaum zweimal derselbe entstanden.</p>\n<p>8.2 a analog · b homolog.</p>\n<div class=\"kasten geloest\"><div class=\"klabel\">8.3</div><p>☐ Die meisten Fachleute halten sie für richtig.</p><p>☐ Viele Beobachtungen haben sie endgültig bewiesen.</p><p><strong>☒</strong> Aus ihr folgt eine Vorhersage, die scheitern kann.</p></div>\n<p>Aus ihr folgt eine Vorhersage, die scheitern kann. Zustimmung vieler Fachleute macht keine Hypothese, und endgültig bewiesen wird in den Naturwissenschaften nichts.</p>\n<p>Wenn falsch: bei 8.2 nach 8.8 Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a>, bei 8.3 nach 8.8 Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u3\">3</a>, bei 8.1 nachfragen. Jetzt weiter mit S. 2.</p>",
+"kontrolle": {
+"frage": "Welche Kombination stimmt? (8.1 · 8.2 a und b · 8.3)",
+"optionen": [
+{
+"text": "Code geerbt · a analog, b homolog · Vorhersage, die scheitern kann",
+"richtig": true
+},
+{
+"text": "Code geerbt · a homolog, b homolog · Vorhersage, die scheitern kann",
+"fehler": "Ähnlich gebaut heißt immer homolog",
+"uebung": 1
+},
+{
+"text": "Code geerbt · a analog, b homolog · durch viele Beobachtungen bewiesen",
+"fehler": "Hypothesen gelten als endgültig bewiesen",
+"uebung": 3
+}
+]
+}
+},
+{
+"kennung": "8.5",
+"stichwort": "Beleg Zähne (Mesonychiden)",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Schritt 3: Ich sage, ob das Erbgut auf die Mesonychiden zeigt.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Schritt 5: Mein Urteil hat einen Grund.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Schritt</strong></th><th><strong>Was Sie tun</strong></th><th><strong>Beleg Zähne (Mesonychiden)</strong></th></tr><tr><td>1 · Befund</td><td>Ähnlichkeit nennen.</td><td>ähnliche dreieckige Backenzähne</td></tr><tr><td>2 · Konvergenz ausgeschlossen?</td><td>Kann sie unabhängig entstanden sein?</td><td>Nein: Bei ähnlicher Nahrung (Fleisch, Fisch) entstehen ähnliche Zähne unabhängig.</td></tr><tr><td>3 · Unabhängige Belege?</td><td>Zeigt ein anderer Beleg (Erbgut, S. 1) auf dieselbe Gruppe?</td><td>Nein: Das Erbgut zeigt auf das Flusspferd, einen Paarhufer, nicht auf die Mesonychiden.</td></tr><tr><td>4 · Vorhersage bestätigt?</td><td>Ist eine Vorhersage eingetroffen?</td><td>Nein: Bis 1995 bestätigte kein Fund eine Vorhersage aus den Zähnen.</td></tr><tr><td>5 · Urteil</td><td>Wie verlässlich ist der Beleg?</td><td>Wenig verlässlich, nur ein Hinweis: Konvergenz möglich, kein anderer Beleg stützt ihn.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Ähnliche Zähne heißen nahe Verwandtschaft. · Das stimmt nicht, weil bei ähnlicher Nahrung ähnliche Zähne unabhängig entstehen können (Konvergenz, DS6). · Fachlich gilt: Ähnlichkeit ist erst ein Beleg, wenn Konvergenz ausgeschlossen ist und andere Belege sie stützen.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Wie verlässlich ist der Beleg „ähnliche Zähne“ für Mesonychiden als Vorfahren?",
+"optionen": [
+{
+"text": "Wenig: Konvergenz ist möglich, kein anderer Beleg stützt ihn.",
+"richtig": true
+},
+{
+"text": "Sehr: Ähnliche Zähne zeigen eine nahe Verwandtschaft an.",
+"fehler": "Ähnliche Zähne heißen nahe Verwandtschaft",
+"uebung": 1
+},
+{
+"text": "Gar nicht: Zähne sagen nie etwas über Verwandtschaft.",
+"fehler": "Ähnlichkeit ist als Beleg wertlos",
+"uebung": 1
+}
+]
+}
+},
+{
+"kennung": "8.6 und 8.4",
+"stichwort": "Das Sprungbein früher Wale. Zurück zur Vorhersage",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich beantworte alle drei Prüffragen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Urteil stützt sich auf die Prüffragen, nicht auf die Zahl der Funde.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Schritt</strong></th><th><strong>Lösung</strong></th></tr><tr><td>1 Befund</td><td>Doppelrolle im Sprungbein, wie nur Paarhufer sie haben.</td></tr><tr><td>2 Konvergenz ausgeschlossen?</td><td>Ja: Paarhufer leben ganz verschieden, schnelle Läufer wie Pferde haben keine Doppelrolle.</td></tr><tr><td>3 Unabhängige Belege?</td><td>Ja: Das Erbgut zeigt auch auf Paarhufer.</td></tr><tr><td>4 Vorhersage bestätigt?</td><td>Ja: Aus dem Erbgut vorhergesagt, 2001 zweimal gefunden.</td></tr><tr><td>5 Urteil</td><td>Verlässlich: alle drei Prüffragen erfüllt; Wale stammen von Paarhufern ab.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Zähne gibt es viele, Sprungbeine nur wenige, das ist zu wenig. · Das stimmt nicht, weil Belege gewichtet und nicht gezählt werden. · Fachlich gilt: Ein Beleg, der alle Prüffragen besteht, wiegt mehr als viele Funde, die Konvergenz erklären kann.</p></div>\n<p>Zurück zu 8.4: Recht hatte das Erbgut; auch „keinem von beiden“ war 1995 gut begründet. Die Zähne waren nur ein Hinweis; das Sprungbein bestätigte die Vorhersage aus dem Erbgut. Vergleichen Sie mit Ihrer Vorhersage.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Wie verlässlich ist das Sprungbein, und wer hatte 1995 recht?",
+"optionen": [
+{
+"text": "Verlässlich, alle drei Prüffragen erfüllt · recht hatte das Erbgut",
+"richtig": true
+},
+{
+"text": "Wenig verlässlich, zu wenige Sprungbeine · recht hatten die Zähne",
+"fehler": "Belege gezählt statt gewichtet",
+"uebung": 1
+},
+{
+"text": "Verlässlich, weil es ähnlich aussieht · beide hatten gleich recht",
+"fehler": "Ähnlichkeit allein gilt als Beleg",
+"uebung": 1
+}
+]
+}
+},
+{
+"kennung": "8.7",
+"stichwort": "Warum nur Fossilien?",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>a) Drei Gruppen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>b) Ich nenne das Aussterben der Linien und eine Ursache dafür.</span></label></div>",
+"hinten": "<p>a) Rinder, Flusspferde und heutige Wale.</p>\n<p>b) Ihre Linien sind ausgestorben (†); nur eine Linie führt bis zu den heutigen Walen. Aussterben ist der Normalfall: Die Umwelt ändert sich, und Linien, deren Merkmale nicht mehr passen, enden; über 99 von 100 Arten sind ausgestorben, deshalb überleben Zwischenformen fast nie bis heute.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Pakicetus ist der direkte Vorfahr der heutigen Wale, aus ihm wurden sie. · Das stimmt nicht: Pakicetus steht als Seitenast mit †, seine Linie endete; die Wale gingen aus verwandten Populationen hervor. · Fachlich gilt: Die meisten Linien sterben aus, nur wenige führen bis heute.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u2\">2</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Welche Kombination stimmt? (a: Gruppen, die heute leben · b: Grund für „nur Fossilien“)",
+"optionen": [
+{
+"text": "Rinder, Flusspferde, Wale · ihre Linien sind ausgestorben",
+"richtig": true
+},
+{
+"text": "Rinder, Flusspferde, Wale · sie wurden zu heutigen Walen",
+"fehler": "Ausgestorbenen Seitenast für den Vorfahren der heutigen Wale gehalten",
+"uebung": 2
+},
+{
+"text": "Pakicetus, Flusspferde, Wale · ihre Linien sind ausgestorben",
+"fehler": "Fossile Seitenäste als lebend gezählt",
+"uebung": 2
+}
+]
+}
+},
+{
+"kennung": "8.8",
+"stichwort": "Sicherung: Wann ist ein Beleg verlässlich?",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Fassung nennt alle drei Prüffragen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ich sage, was Ähnlichkeit allein ist.</span></label></div>",
+"hinten": "<p>Tragfähig ist zum Beispiel: Ein Beleg ist verlässlich, wenn die Ähnlichkeit nicht durch Konvergenz erklärbar ist, wenn unabhängige Belege aus anderen Fächern dasselbe zeigen und wenn eine Vorhersage daraus bestätigt wurde. Ähnlichkeit allein ist nur ein Hinweis.</p>\n<p>Ergänzen Sie in einer zweiten Farbe, was Ihrer Fassung fehlt.</p>\n<p>Wenn falsch (etwa die bestätigte Vorhersage fehlt): erst Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "8.9 und 8.10",
+"stichwort": "Ohne Nachsehen: Prestin, Antwort auf die Leitfrage",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>8.9: genau ein Kreuz in a) und eines in b).</span></label><label class=\"haken\"><input type=\"checkbox\"><span>8.10: Mehrere Antworten gelten. Ich nenne die Prüffragen und die Belege für Paarhufer und sage, warum die Zähne nicht zählen.</span></label></div>",
+"hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">8.9</div><p>☐ A Fledermäuse und Zahnwale sind näher miteinander verwandt als gedacht.</p><p><strong>☒</strong> B Das ähnliche Prestin ist in beiden Linien unabhängig entstanden.</p><p>☐ C Das Prestin-Gen wurde von einer Fledermaus auf einen Wal übertragen.</p><p>☐ D Der Ultraschall hat das Prestin beider Tiere gleich verändert.</p><p>b) Kreuzen Sie den entscheidenden Grund an (genau ein Kreuz):</p><p><strong>☒</strong> 1 Viele andere Gene und Fossilien zeigen, dass beide nur entfernt verwandt sind.</p><p>☐ 2 Beide brauchten für die Echoortung dasselbe Prestin und bildeten es deshalb.</p><p>☐ 3 Ein ähnliches Protein zeigt immer, dass zwei Arten eng miteinander verwandt sind.</p><p>☐ 4 Prestin kommt nur bei Tieren vor, die ihre Beute mit Ultraschall orten.</p></div>\n<p>a) B · b) Grund 1. A und Grund 3 halten Ähnlichkeit für Verwandtschaft; viele andere Gene und Fossilien zeigen das Gegenteil, also Konvergenz. Grund 2 unterstellt eine Absicht. C: Eine solche Übertragung ist nicht belegt. D: Ultraschall verändert keine Gene. Grund 4: Prestin haben alle Säugetiere.</p>\n<p>8.10 Tragfähig ist zum Beispiel: Wir prüfen jeden Beleg: Ist eine Ähnlichkeit nicht durch Konvergenz erklärbar, zeigen unabhängige Belege dasselbe und wurde eine Vorhersage bestätigt, ist er verlässlich; so zeigen Erbgut und Sprungbein gemeinsam, dass Wale von Paarhufern abstammen. Die Zähne dagegen kann Konvergenz erklären.</p>\n<p>Wenn falsch: Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u1\">1</a> (8.9) oder Übungskarte <a class=\"sprung\" href=\"#b13lb2-ds8-u3\">3</a> (8.10).</p>",
+"kontrolle": {
+"frage": "Welche Kombination stimmt bei 8.9? (a · b)",
+"optionen": [
+{
+"text": "a) B unabhängig entstanden · b) Grund 1",
+"richtig": true
+},
+{
+"text": "a) A näher verwandt · b) Grund 3",
+"fehler": "Ähnliches Protein heißt nahe Verwandtschaft",
+"uebung": 1
+},
+{
+"text": "a) B unabhängig entstanden · b) Grund 2",
+"fehler": "Merkmal entsteht, weil es gebraucht wird",
+"uebung": 1
+}
+]
+}
+}
+],
+"uebung": [
+{
+"nr": 1,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich beurteile die Verlässlichkeit eines Belegs mit drei Prüffragen (Konvergenz ausgeschlossen? unabhängige Belege? Vorhersage bestätigt?).",
+"vorn": "<p>Der Beutelwolf (ausgestorben 1936, Tasmanien) jagte wie der Wolf andere Tiere und hatte einen Schädel, der dem des Wolfs stark ähnelt. Die Weibchen trugen ihre Jungen in einem Beutel, wie Kängurus. Sein Erbgut steht dem der Beuteltiere nahe.</p>\n<p>Prüfen Sie den Befund „ähnlicher Schädel“ mit den drei Prüffragen und urteilen Sie, ob Beutelwolf und Wolf nah verwandt sind.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Alle drei Prüffragen beantwortet?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Urteil mit Grund?</span></label></div>",
+"hinten": "<p>1 Konvergenz ausgeschlossen? Nein: Beide jagten ähnliche Beute; ähnliche Schädel können unabhängig entstehen.</p>\n<p>2 Unabhängige Belege: Beutel und Erbgut zeigen auf Beuteltiere, nicht auf Wölfe.</p>\n<p>3 Bestätigte Vorhersage: keine für die Verwandtschaft mit dem Wolf.</p>\n<p>Urteil: Nicht nah verwandt; der Schädel ist ein Fall von Konvergenz.</p>"
+},
+{
+"nr": 2,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich begründe am Wal-Stammbaum, warum Aussterben der Normalfall ist.",
+"vorn": "<p>Von den Rüsseltieren kennt man als Fossilien weit über 100 Arten. Heute leben noch 3 Arten: Afrikanischer Steppenelefant, Afrikanischer Waldelefant und Asiatischer Elefant.</p>\n<p>a) Schätzen Sie den Anteil der bekannten Rüsseltierarten, der heute noch lebt.</p>\n<p>b) Erklären Sie mit dem Kasten AUSSTERBEN (Materialblatt) den Grund dafür, dass nur so wenige Rüsseltierarten überlebt haben.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) eine Zahl oder ein Anteil?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) nenne ich eine Ursache des Aussterbens?</span></label></div>",
+"hinten": "<p>a) Weniger als 3 von 100 (3 von über 100 Arten).</p>\n<p>b) Die Umwelt ändert sich (Klima, Konkurrenten); Arten, deren Merkmale nicht mehr passen, haben zu wenige Nachkommen und sterben aus. Das trifft fast alle Arten (über 99 von 100), bei den Rüsseltieren wie beim Wal-Stammbaum.</p>"
+},
+{
+"nr": 3,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich erkläre, warum eine bestätigte Vorhersage einen Beleg verlässlicher macht.",
+"vorn": "<p>Fossilien zeigen Fische mit fleischigen, knochigen Flossen (etwa Eusthenopteron) vor etwa 385 Millionen Jahren und erste Vierbeiner vor etwa 365 Millionen Jahren. Neil Shubin und sein Team suchten deshalb gezielt in rund 375 Millionen Jahre alten Gesteinen auf der Ellesmere-Insel (Kanada). 2004 fanden sie Tiktaalik: einen Fisch mit Schuppen und Kiemen, aber mit Hals und Flossen mit kräftigen Knochen wie bei Gliedmaßen.</p>\n<p>a) Nennen Sie die Vorhersage, nach der das Team gesucht hat.</p>\n<p>b) Erklären Sie den Grund dafür, dass der Fund verlässlicher ist als ein zufälliger Fund.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) nenne ich Alter und Art des erwarteten Fossils?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) steht, dass man vorher falsch liegen konnte?</span></label></div>",
+"hinten": "<p>a) In etwa 375 Millionen Jahre alten Gesteinen müsste es Zwischenformen zwischen Fischen und Vierbeinern geben.</p>\n<p>b) Die Vorhersage hätte scheitern können: Hätte das Team dort nichts oder nur ganz andere Tiere gefunden, wäre sie widerlegt gewesen. Wird so eine Vorhersage bestätigt, stützt das die Hypothese stärker als ein Fund, den man nachträglich deutet.</p>"
+},
+{
+"nr": 4,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Vertiefung: Konvergenz auch bei nahen Verwandten",
+"vorn": "<p>Wale und Flusspferde haben fast keine Haare und keine Talgdrüsen. Ein Vergleich des Erbguts (2021) zeigte: Die Gene für Haare und Talgdrüsen sind bei beiden ausgeschaltet, aber durch verschiedene Mutationen an verschiedenen Stellen.</p>\n<p>Ein Mitschüler sagt: „Die haarlose Haut haben beide von ihrem gemeinsamen Vorfahren geerbt.“</p>\n<p>Beurteilen Sie die Aussage mit dem Befund.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich nutze die verschiedenen Mutationen als Argument?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Urteil hat einen Grund?</span></label></div>",
+"hinten": "<p>Die Aussage trägt nicht. Wäre die haarlose Haut geerbt, müssten beide dieselben Mutationen tragen. Verschiedene Mutationen zeigen: Sie ist in beiden Linien unabhängig entstanden (Konvergenz), obwohl Wal und Flusspferd nächste Verwandte sind. Der gemeinsame Vorfahr hatte wahrscheinlich noch Haare. Auch bei nahen Verwandten muss man Konvergenz prüfen.</p>"
+},
+{
+"nr": 5,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Vertiefung: Prüfstein Intelligent Design",
+"vorn": "<p>Intelligent Design behauptet: Manche Strukturen in Lebewesen sind zu verwickelt, um durch Evolution entstanden zu sein; ein intelligenter Urheber hat sie geschaffen. Ob jemand an Gott glaubt, ist hier nicht die Frage.</p>\n<p>a) Leiten Sie aus der Aussage eine Vorhersage ab, die an einem Befund scheitern könnte, oder begründen Sie, dass das nicht geht.</p>\n<p>b) Beurteilen Sie mit dem Kriterium aus 8.3, ob Intelligent Design eine naturwissenschaftliche Hypothese ist.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) prüfe ich, welcher Befund der Aussage widersprechen würde?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) nenne ich das Kriterium?</span></label></div>",
+"hinten": "<p>a) Es geht nicht: Jeder Befund lässt sich mit einem Urheber erklären, der alles so geschaffen haben kann. Kein denkbarer Befund widerspricht der Aussage.</p>\n<p>b) Keine naturwissenschaftliche Hypothese: Aus ihr folgt keine Vorhersage, die scheitern kann (Kriterium aus DS1 und 8.3). Über Glauben sagt dieses Urteil nichts; es sagt nur, dass die Naturwissenschaft die Aussage nicht prüfen kann.</p>"
+},
+{
+"nr": 6,
+"niveau": 3,
+"niveau_wort": "Transfer",
+"stichwort": "Transfer: Was fehlende Fossilien zeigen",
+"vorn": "<p>Fossilien von Quastenflossern, urtümlichen Fischen, kennt man bis vor etwa 66 Millionen Jahren, danach keine mehr. Man hielt sie für ausgestorben. 1938 fing ein Fischer vor Südafrika einen lebenden Quastenflosser (Gattung Latimeria); er lebt in 150 bis 700 m Tiefe an steilen Felshängen.</p>\n<p>a) Erklären Sie den Grund dafür, dass aus fehlenden Fossilien nicht sicher folgt, dass eine Gruppe ausgestorben ist.</p>\n<p>b) Beurteilen Sie: „Dann lebt vielleicht auch Pakicetus noch irgendwo.“</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) nenne ich, wie selten Fossilien entstehen?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) vergleiche ich Lebensraum und Fundlage?</span></label></div>",
+"hinten": "<p>a) Fossilien entstehen nur selten und werden nur zum kleinen Teil gefunden. Fehlt ein Fossil, ist das ein schwacher Beleg; ein lebender Fund widerlegt ihn sofort.</p>\n<p>b) Sehr unwahrscheinlich: Pakicetus war ein Säugetier mit vier Beinen an Land und in Ufernähe. Solche Tiere würde man finden, anders als einen Fisch in großer Tiefe; in allen jüngeren Gesteinen fehlt er. Der Quastenflosser zeigt nur: Fehlen ist ein schwächerer Beleg als ein Fund.</p>"
 }
 ]
 }
@@ -1341,6 +1529,7 @@ window.KARTEN = {
 {
 "id": "b13lb2",
 "ds": [
+8,
 7,
 6,
 5,
