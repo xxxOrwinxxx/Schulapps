@@ -149,6 +149,13 @@ a.sprung{font-weight:700}
 .zeile.wahl[aria-checked="true"] .text::after{content:" (gewählt)";color:var(--leise);font-size:14px}
 .haupt[disabled]{opacity:.55}
 .tergebnis{margin:12px 0 0}
+/* Diagnose im Lösungsvorschlag (Lehrkraft 01.12.2026: Ergebnis und Lösung zusammenführen, nichts doppelt) */
+.wahl-ein{border-radius:8px;padding:4px 8px;margin:4px -8px;border:1.5px solid var(--akzent)}
+.wahl-ein.falsch{border-color:var(--warn)}
+.wahl-ein .diag-mark{display:block;font-weight:700;font-size:14px;color:var(--akzent)}
+.wahl-ein.falsch .diag-mark{color:var(--warn)}
+.kasten.diag-ein{background:var(--warn-hell);border-left:4px solid var(--warn)}
+.kasten.diag-ein .klabel{color:var(--warn)}
 .tergebnis .tkopf{margin:0 0 4px}
 .teil b,.ergebnis .denk b,.optionen b{display:inline;font-size:inherit;font-weight:700;color:inherit}
 
@@ -568,61 +575,59 @@ function karteSeite(kid, key, teil) {
       return `<span class="teil">${e && !schon ? `<b>${esc(e)}:</b> ` : ""}${esc(s)}</span>`;
     }).join("");
   }
-  function optionenHtml(d) {  // alle Optionen nach der Antwort, richtige und eigene markiert (mit Wort, nicht nur Farbe)
-    if (!c.kontrolle || !c.kontrolle.optionen || !d.wahl) return "";
-    // gleiche Reihenfolge wie bei der Frage (sonst springt die richtige nach oben und wirkt vorgegeben)
-    const rang = t => { const i = (d.reihe || []).indexOf(t); return i < 0 ? 99 : i; };
-    const liste = d.reihe ? c.kontrolle.optionen.slice().sort((x, y) => rang(x.text) - rang(y.text)) : c.kontrolle.optionen;
-    return `<ul class="optionen" aria-label="Alle Antwortmöglichkeiten">` + liste.map(o => {
-      const eigen = o.text === d.wahl;
-      const cls = o.richtig ? "richtig" : eigen ? "gewaehlt" : "";
-      const mark = o.richtig ? (eigen ? "✓ Ihre Wahl, richtig" : "✓ richtig") : eigen ? "✗ Ihre Wahl" : "";
-      return `<li class="${cls}"><span class="mark">${mark}</span><span class="otext">${optHtml(o.text)}</span></li>`;
-    }).join("") + `</ul>`;
+  function teileHtml(d) {  // Lehrkraft 01.12.2026: keine Optionslisten, die Lösung steht direkt darunter im Lösungsvorschlag
+    return d.teile.filter(t => !t.ok && !kreuzKasten(t.etikett)).map(t => `<div class="tergebnis"><p class="tkopf"><b>✗ ${esc(t.etikett)}</b></p>` +
+      `<p class="denk"><b>Ihre Wahl:</b> ${esc(t.wahl)}</p>` +
+      (t.fehler ? `<p class="denk"><b>Ihr Denkfehler:</b> ${esc(t.fehler)}</p>` : "") +
+      (t.tipp ? `<p class="denk"><b>Darum falsch:</b> ${esc(t.tipp)}</p>` : "") + `</div>`).join("");
   }
-  function teileHtml(d) {  // je Teil: richtig gewählt kurz, falsch gewählt mit allen Optionen, Denkfehler und Grund
-    return d.teile.map(t => {
-      if (t.ok) return `<div class="tergebnis"><ul class="optionen"><li class="richtig"><span class="mark">✓ ${esc(t.etikett)}: richtig</span>` +
-        `<span class="otext">${esc(t.wahl)}</span></li></ul></div>`;
-      const tdef = (c.kontrolle.teile || []).find(x => x.etikett === t.etikett);
-      const rang = x => { const i = (t.reihe || []).indexOf(x); return i < 0 ? 99 : i; };
-      const liste = tdef ? tdef.optionen.slice().sort((x, y) => rang(x.text) - rang(y.text)) : [];
-      return `<div class="tergebnis"><p class="tkopf"><b>✗ ${esc(t.etikett)}: falsch</b></p>` +
-        (t.fehler ? `<p class="denk"><b>Ihr Denkfehler:</b> ${esc(t.fehler)}</p>` : "") +
-        (t.tipp ? `<p class="denk"><b>Darum falsch:</b> ${esc(t.tipp)}</p>` : "") +
-        `<ul class="optionen" aria-label="Antwortmöglichkeiten ${esc(t.etikett)}">` + liste.map(o => {
-          const eigen = o.text === t.wahl;
-          const cls = o.richtig ? "richtig" : eigen ? "gewaehlt" : "";
-          const mark = o.richtig ? "✓ richtig" : eigen ? "✗ Ihre Wahl" : "";
-          return `<li class="${cls}"><span class="mark">${mark}</span><span class="otext">${esc(o.text)}</span></li>`;
-        }).join("") + `</ul></div>`;
-    }).join("");
+  // Kreuzkasten des Lösungsvorschlags zu einem Teil (Etikett wie „8.1“)
+  const kreuzKasten = e => hinten && [...hinten.querySelectorAll(".kasten.geloest")].find(k => {
+    const l = k.querySelector(".klabel"); return l && l.textContent.trim() === e; });
+  const ohneKreuz = p => p.textContent.replace(/^\s*[☐☒]\s*/, "").trim();
+  function einbauen(d) {  // Diagnose direkt in den Lösungsvorschlag: eigene Wahl markieren, Denkfehler unter den Kasten
+    if (!hinten) return;
+    hinten.querySelectorAll(".kasten.diag-ein, .diag-mark").forEach(x => x.remove());
+    hinten.querySelectorAll(".wahl-ein").forEach(x => x.classList.remove("wahl-ein", "falsch"));
+    if (!d || !d.teile) return;
+    for (const t of d.teile) {
+      const k = kreuzKasten(t.etikett);
+      if (!k) continue;
+      const p = [...k.querySelectorAll("p")].find(x => ohneKreuz(x) === t.wahl);
+      if (p) {
+        p.classList.add("wahl-ein"); if (!t.ok) p.classList.add("falsch");
+        p.insertAdjacentHTML("afterbegin", `<span class="diag-mark">${t.ok ? "✓ Ihre Wahl, richtig" : "✗ Ihre Wahl"}</span>`);
+      }
+      // nur der Denkfehler: warum die Wahl falsch ist, sagt der Lösungsvorschlag direkt darunter (sonst doppelt)
+      if (!t.ok && t.fehler) k.insertAdjacentHTML("afterend", `<div class="kasten diag-ein"><div class="klabel">✗ ${esc(t.etikett)}: Ihr Denkfehler</div>` +
+        `<p>${esc(t.fehler)}</p></div>`);
+    }
   }
   function ergebnisHtml(d) {
     if (d.teile) {
       const falsch = d.teile.filter(t => !t.ok);
       if (!falsch.length) return `<div class="ergebnis ok" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><p class="urteil">Richtig</p>` +
-        `<p class="denk">Alle Teile stimmen. Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten.</p>${teileHtml(d)}</div></div>`;
+        `<p class="denk">Alle Teile stimmen. Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten.</p></div></div>`;
       const nrn = (d.uebung || []).filter(n => ds.uebung.some(u => u.nr === n));
       const nachfragen = falsch.filter(t => !t.uebung).map(t => t.etikett);
       return `<div class="ergebnis warn" role="status"><span class="sym warn" aria-hidden="true">✗</span><div class="text">` +
         `<p class="urteil">Falsch bei ${esc(falsch.map(t => t.etikett).join(", "))}</p>${teileHtml(d)}` +
-        `<p class="denk">Korrigieren Sie in einer anderen Farbe.` +
+        `<p class="denk">Ihre Wahl und Ihr Denkfehler stehen im Lösungsvorschlag darunter. Korrigieren Sie in einer anderen Farbe.` +
         (nrn.length ? ` Übungskarte ${nrn.join(" und ")} ${nrn.length > 1 ? "kommen" : "kommt"} in Ihren Übungsweg.` : "") +
         (nachfragen.length ? ` Zu ${esc(nachfragen.join(", "))} fragen Sie bitte nach.` : "") + `</p></div></div>`;
     }
     if (d.ok) return `<div class="ergebnis ok" role="status"><span class="sym" aria-hidden="true">✓</span><div class="text"><p class="urteil">Richtig</p>` +
-      `<p class="denk">${c.kontrolle ? "Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten." : "Weiter mit der nächsten Karte."}</p>${optionenHtml(d)}</div></div>`;
+      `<p class="denk">${c.kontrolle ? "Vergleichen Sie Ihre Begründung mit dem Lösungsvorschlag unten." : "Weiter mit der nächsten Karte."}</p></div></div>`;
     const n = ueb1(d);
     if (d.offen) return `<div class="ergebnis warn" role="status"><span class="sym frage" aria-hidden="true">?</span><div class="text"><p class="urteil">Offene Frage notiert</p>` +
       `<p class="denk">Sie steht in der Übersicht unter „Ihre offenen Fragen“. So klären Sie sie:</p>${klaeren(d.nachbar)}` +
       (n ? `<p class="denk">Übungskarte ${n} übt genau diese Stelle. Sie steht in Ihrem Übungsweg.</p>` : "") + `</div></div>`;
     const benannt = d.fehler && !/^(Nicht richtig|Noch nicht richtig)$/.test(d.fehler);
     return `<div class="ergebnis warn" role="status"><span class="sym warn" aria-hidden="true">✗</span><div class="text"><p class="urteil">Falsch</p>` +
+      (d.wahl && c.kontrolle ? `<p class="denk"><b>Ihre Wahl:</b> ${optHtml(d.wahl)}</p>` : "") +
       (benannt ? `<p class="denk"><b>Ihr Denkfehler:</b> ${esc(d.fehler)}</p>` : "") +
       (d.tipp ? `<p class="denk"><b>Darum falsch:</b> ${esc(d.tipp)}</p>` : "") +
-      optionenHtml(d) +
-      `<p class="denk">Korrigieren Sie in einer anderen Farbe.${n ? ` Übungskarte ${n} kommt in Ihren Übungsweg.` : ""}</p></div></div>`;
+      `<p class="denk">${c.kontrolle ? "Die richtige Antwort steht im Lösungsvorschlag darunter. " : ""}Korrigieren Sie in einer anderen Farbe.${n ? ` Übungskarte ${n} kommt in Ihren Übungsweg.` : ""}</p></div></div>`;
   }
   function zurUebung(n) {  // Übungskarte jetzt; danach führt „weiter“ zurück in die Lösungskarten
     const u = `${key}/u${n}`;
@@ -635,7 +640,7 @@ function karteSeite(kid, key, teil) {
   }
 
   function stufe(s) {
-    mitte.innerHTML = ""; unten.innerHTML = "";
+    mitte.innerHTML = ""; unten.innerHTML = ""; einbauen(null);
     if (!c.hinten) {
       setzeLeiste(`<a class="haupt" data-fertig href="${weiterZiel}">${weiterLabel}</a>`);
     } else if (s === "zu") {
@@ -761,6 +766,7 @@ function karteSeite(kid, key, teil) {
       hinten.hidden = false;
       const d = diagnose[id];
       const n = d.ok ? null : ueb1(d);
+      einbauen(d);
       (c.kontrolle ? mitte : unten).innerHTML = ergebnisHtml(d);
       let l;
       if (d.ok) l = `<a class="haupt" href="${weiterZiel}">${weiterLabel}</a>` +
