@@ -1,5 +1,5 @@
 window.KARTEN = {
-"stand": "2026-12-03",
+"stand": "2026-12-04",
 "lbs": [
 {
 "id": "b13lb2",
@@ -1679,6 +1679,112 @@ window.KARTEN = {
 ]
 }
 ]
+},
+{
+"id": "nw13lb5",
+"titel": "LB5 Modellbildung-Grundlagen",
+"fach": "Naturwissenschaften",
+"ds": [
+{
+"nr": 1,
+"key": "nw13lb5-ds1",
+"titel": "Wie kommt man von der echten Weltbevölkerung zu einem Modell, das beantwortet, wie viele Menschen 2100 auf der Erde leben?",
+"loesung": [
+{
+"kennung": "1.1 und 1.2",
+"stichwort": "Aus dem Kopf",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 1.2 habe ich genau zwei Kreuze.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th></th><th><strong>Auftrag</strong></th><th><strong>Ergebnis</strong></th></tr><tr><td>a</td><td>Berechnen Sie 1 % mehr als 8 Milliarden.</td><td>8,08 Milliarden</td></tr><tr><td>b</td><td>Berechnen Sie 8 · 1,3 · 1,3.</td><td>etwa 13,5</td></tr><tr><td>c</td><td>Lesen Sie ab: Jahr, in dem 4 Milliarden Menschen lebten</td><td>etwa 1975 (1970 bis 1980 gilt)</td></tr></table></div>\n<p>1.2</p>\n<p>☐ Wer 17 mit 344 malnimmt und durch 100 teilt, erhält etwa 58.</p>\n<p>☒ Das Auto braucht im Winter wie im Sommer 17 kWh je 100 km.</p>\n<p>☐ 17 kWh je 100 km sind umgerechnet 0,17 kWh je Kilometer Fahrt.</p>\n<p>☒ Der Strom hat zu jeder Stunde den Mix des Jahresmittels 2025.</p>\n<p>Die beiden ohne Kreuz sind Rechenschritte: Sie stimmen immer. Die Rechnung war schon ein Modell: Sie stimmt nur, wenn die Annahmen stimmen.</p>\n<p>1.3 hat keine richtige Antwort; sie wird nach 1.6 aufgelöst. Jede Wahl mit Grund gilt.</p>\n<p>Wenn falsch: Antwort Schritt für Schritt mit dieser Karte vergleichen, dann nachfragen.</p>"
+},
+{
+"kennung": "1.4",
+"stichwort": "Wortmodell eines Mitschülers prüfen",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe jeden Satz mit M3 oder mit „Stand heute“ geprüft.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jeder Fehler hat einen Grund und eine Verbesserung.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Satz im Wortmodell</strong></th><th><strong>Fehler? (☒)</strong></th><th><strong>weil … / so ist es besser</strong></th></tr><tr><td>Wir betrachten die Menschen in Tokio.</td><td>☒</td><td>Gefragt ist ganz Japan, nicht Tokio. Besser: alle Menschen in Japan, von heute bis 2050.</td></tr><tr><td>Wir nehmen an, dass Frauen weiterhin etwa 1,2 Kinder bekommen.</td><td>☐</td><td>Annahme über die Zukunft, Wert aus M3.</td></tr><tr><td>Wir nehmen an, dass heute gut 124 Millionen Menschen in Japan leben.</td><td>☒</td><td>Startwert aus M3, keine Annahme. Besser (mehrere gelten): Die Lebenserwartung bleibt bei etwa 87 (Frauen) und 81 Jahren (Männer).</td></tr><tr><td>Wir lassen die 47 Präfekturen (Verwaltungsbezirke) weg, weil nur nach ganz Japan gefragt ist.</td><td>☐</td><td>Gefragt ist nur ganz Japan.</td></tr><tr><td>Wir lassen die Wanderung weg, weil Japan eine Insel ist.</td><td>☒</td><td>Laut M3 ziehen jährlich etwa 240 000 mehr zu als weg, gut ein Viertel der 0,8 Millionen, die mehr sterben als geboren werden. Besser: Wir nehmen an, dass es so bleibt.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Satz 3 gilt als Annahme, weil eine Zahl darin steht. Die Zahl von heute steht schon fest: Sie ist der Startwert, keine Annahme.</p></div>\n<p>Wenn falsch: bei Satz 1 erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u1\">1</a>, bei Satz 3 Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u2\">2</a>, bei Satz 5 Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u3\">3</a>.</p>"
+},
+{
+"kennung": "1.5",
+"stichwort": "Weglassen beurteilen",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mein Grund nennt die Frage, nicht das System.</span></label></div>",
+"hinten": "<p>Nicht vertretbar, weil genau nach den Regionen gefragt ist: Afrika südlich der Sahara wächst, China schrumpft; in der Weltzahl heben sich beide teilweise auf.</p>\n<p>Für die Frage „Wie viele Menschen leben 2100 auf der Erde?“ ist es dagegen vertretbar, weil sie nur die Summe will.</p>\n<p>Ob ein Weglassen vertretbar ist, entscheidet die Frage, nicht das System.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "1.6 und 1.3",
+"stichwort": "Ihr Wortmodell, zurück zur Vorhersage",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Annahmen legen fest, wie es weitergeht, und nennen Werte.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jedes Weglassen hat einen Grund.</span></label></div>",
+"hinten": "<p>Tragfähig ist zum Beispiel:</p>\n<div class=\"tab\"><table><tr><th></th><th><strong>Ihr Wortmodell (Annahmen meist über die Zukunft)</strong></th></tr><tr><td>Wir betrachten …</td><td>alle Menschen auf der Erde, von heute bis 2100</td></tr><tr><td>Wir nehmen an, dass … (Annahme 1 mit Zahl aus M2)</td><td>1 die Kinderzahl je Frau weltweit langsam sinkt und etwa 2050 den Wert 2,1 erreicht (laut M2 liegt die Welt mit 2,2 nur knapp darüber) · 2 sie danach bis 2100 auf etwa 1,8 sinkt · 3 die Lebenserwartung weiter steigt, auf etwa 77 Jahre im Jahr 2050</td></tr><tr><td>Wir lassen … weg, weil …</td><td>1 Wanderung, weil niemand die Erde verlässt · 2 Kriege und Seuchen, weil man sie nicht vorhersagen kann</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>„Afrika hat viele Länder.“ Das beschreibt das System, es ist keine Annahme.</p></div>\n<p>Zurück zu 1.3: Jede der drei Zahlen hängt an einer Annahme zur Kinderzahl (oder am Fortschreiben). Prüfen Sie, welcher Annahme Sie mit M2 jetzt trauen.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u2\">2</a>, dann weiter.</p>"
+},
+{
+"kennung": "1.7",
+"stichwort": "Zwei Modelle, zwei Zahlen",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ich nutze die Höchststände aus M4.</span></label></div>",
+"hinten": "<p>Vor allem kommt es darauf an, wann die Kinderzahl sinkt: Beim IHME sinkt sie schneller und damit früher (M4: Höchststand 2064 statt Mitte der 2080er); über Jahrzehnte werden weniger Kinder geboren. Die Welt schrumpft deshalb schon ab 2064, bei der UN wächst sie bis Mitte der 2080er.</p>\n<p>Weiterdenken: Muss eines der Modelle falsch sein? Nein: Jedes gilt unter seinen Annahmen; welches besser trifft, zeigt erst der Vergleich mit neuen Daten (Modelltest).</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u6\">6</a>, dann weiter.</p>"
+},
+{
+"kennung": "1.8",
+"stichwort": "Sicherung: Wann ist ein Modell gut?",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ich nenne, wovon die Güte eines Modells abhängt.</span></label></div>",
+"hinten": "<p>Fertige Fassung (wie auf der Folie): Kein Modell erfasst ein System vollständig; es ist gut, wenn es seine Frage mit vertretbarem Aufwand beantwortet. Größen, die die Frage nicht braucht, machen es nur aufwendiger.</p>\n<p>Beispiel: Weltregionen wegzulassen ist gut für die Frage nach der Weltzahl, weil sie die Summe nicht ändern, aber nicht für die Frage nach den Regionen (1.5).</p>\n<p>Ergänzen Sie Ihre Fassung in einer zweiten Farbe, wo ein Teil fehlt.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "1.9 und 1.10",
+"stichwort": "Ohne Nachsehen, Antwort auf die Leitfrage",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Annahmen beschreiben die Zukunft, nicht den Stand heute.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>1.10 nennt System, Frage, Annahmen und Weglassen.</span></label></div>",
+"hinten": "<p>Tragfähig ist zum Beispiel:</p>\n<div class=\"tab\"><table><tr><th></th><th><strong>Ihre Antwort</strong></th></tr><tr><td>Wir betrachten …</td><td>alle in Deutschland zugelassenen Elektroautos, von heute bis 2035</td></tr><tr><td>Wir nehmen an, dass …</td><td>jedes Jahr etwa so viele Elektroautos neu zugelassen werden wie heute; ein Elektroauto etwa 15 Jahre fährt, bevor es abgemeldet wird.</td></tr><tr><td>Wir lassen … weg, weil …</td><td>Verbrenner, die zu Elektroautos umgebaut werden, weil das sehr selten ist.</td></tr><tr><td>Weglassen vertretbar?</td><td>Ja: Es sind so wenige, dass sie die Zahl 2035 kaum ändern. Gefragt ist nur eine ungefähre Zahl.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>„Heute sind schon über eine Million Elektroautos zugelassen.“ Das ist der Startwert, keine Annahme.</p></div>\n<p>1.10 Man grenzt das System ab, alle Menschen auf der Erde bis 2100, und legt die Frage fest, die das Modell beantworten soll. Dann schreibt man ein Wortmodell mit den nötigen Größen, mit Annahmen, etwa zur Kinderzahl je Frau, und mit Einflüssen, die man bewusst weglässt, weil das für diese Frage vertretbar ist.</p>\n<p>Wenn falsch: Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u2\">2</a>, beim Urteil Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds1-u3\">3</a>.</p>"
+}
+],
+"uebung": [
+{
+"nr": 1,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich formuliere die Frage, die ein Modell beantworten soll, und grenze damit das System ab.",
+"vorn": "<p>Thema: die Schülerinnen und Schüler Ihrer Schule.</p>\n<p>Formulieren Sie in Ihren Unterlagen eine Frage zu einem Zeitpunkt in der Zukunft, die ein Modell beantworten kann, und grenzen Sie das System ab: Nennen Sie, wer dazugehört und welcher Zeitraum gilt.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Meine Frage fragt nach einem Zeitpunkt in der Zukunft.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ich nenne, wer dazugehört und bis wann.</span></label></div>",
+"hinten": "<p>Mehrere Antworten gelten. Tragfähig ist zum Beispiel: „Wie viele Schülerinnen und Schüler besuchen im Schuljahr 2030/31 unsere Schule?“</p>\n<p>System: alle Schülerinnen und Schüler der Schule, Vorklasse bis 13. Klasse; von heute bis zum Schuljahr 2030/31.</p>\n<p>Nicht trägt: „Unsere Schule hat viele Klassen und Fächer.“ Das beschreibt nur das System.</p>"
+},
+{
+"nr": 2,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich nenne Annahmen und bewusst weggelassene Einflüsse eines Wortmodells.",
+"vorn": "<p>Frage: Wie viele Menschen leben 2040 in Nürnberg?</p>\n<p>Ordnen Sie in Ihren Unterlagen jeden Satz zu: Annahme (A), bewusst weggelassener Einfluss (W) oder keins von beiden (K).</p>\n<p>1 Frauen bekommen im Schnitt weiterhin knapp 1,4 Kinder.</p>\n<p>2 Umzüge innerhalb der Stadt bleiben unberücksichtigt.</p>\n<p>3 Nürnberg liegt an der Pegnitz.</p>\n<p>4 Jedes Jahr ziehen 3 000 Menschen mehr zu als weg.</p>\n<p>5 Ein mögliches neues Großunternehmen wird nicht eingerechnet.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Jede Annahme nennt einen Wert oder eine Entwicklung.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ein Satz, der nur beschreibt, ist weder A noch W.</span></label></div>",
+"hinten": "<p>1 A · 2 W · 3 K · 4 A · 5 W</p>\n<p>Satz 3 beschreibt das System; für die Frage spielt er keine Rolle.</p>\n<p>Die Zahl 3 000 ist ein frei gewähltes Beispiel für eine Annahme.</p>"
+},
+{
+"nr": 3,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich beurteile, ob das Weglassen eines Einflusses für die Frage vertretbar ist.",
+"vorn": "<p>Frage: Wie viele Menschen leben 2040 in Nürnberg?</p>\n<p>Beurteilen Sie in Ihren Unterlagen, ob man diese Einflüsse weglassen darf, mit „vertretbar“ oder „nicht vertretbar“ und einem Grund, der die Frage nennt:</p>\n<p>(a) Umzüge von einem Stadtteil in einen anderen</p>\n<p>(b) Zuzug aus anderen Städten und dem Ausland</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mein Grund nennt die Frage.</span></label></div>",
+"hinten": "<p>(a) Vertretbar, weil ein Umzug innerhalb der Stadt die Zahl aller Einwohner nicht ändert.</p>\n<p>(b) Nicht vertretbar, weil Städte vor allem durch Zuzug wachsen oder schrumpfen; ohne ihn beantwortet das Modell die Frage falsch.</p>\n<p>Für die Frage „Wie viele Menschen leben 2040 im Stadtteil Gostenhof?“ wäre (a) nicht vertretbar.</p>"
+},
+{
+"nr": 4,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Die Frage bestimmt die Größen",
+"vorn": "<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  ·  Größen, die eine Statistikerin für die Welt gesammelt hat</strong></p><p>1 Geburten je Jahr</p><p>2 Sterbefälle je Jahr</p><p>3 Altersaufbau: wie viele Menschen in jedem Alter leben</p><p>4 Wanderung zwischen den Ländern</p><p>5 Zahl der Staaten</p></div></td><td>Modell A: „Wie viele Menschen leben 2100 auf der Erde?“<br>Modell B: „Wie viele Menschen sind 2100 älter als 65 Jahre?“<br>Legen Sie in Ihren Unterlagen eine Tabelle an (Größe aus dem Material, Modell A, Modell B) und tragen Sie je Größe „nötig“ oder „nicht nötig“ mit kurzem Grund ein.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich alle fünf Größen aus dem Material eingetragen?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Grund nennt jeweils die Frage des Modells.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Größe aus dem Material</strong></th><th><strong>Modell A</strong></th><th><strong>Modell B</strong></th></tr><tr><td>1 Geburten</td><td>nötig, Geburten erhöhen die Zahl aller Menschen</td><td>nötig, aber nur bis 2034: wer später geboren wird, ist 2100 nicht älter als 65</td></tr><tr><td>2 Sterbefälle</td><td>nötig, Sterbefälle senken die Zahl aller Menschen</td><td>nötig, Sterbefälle senken die Zahl der Älteren</td></tr><tr><td>3 Altersaufbau</td><td>nötig, weil die Zahl der Geburten davon abhängt, wie viele Frauen im Alter für Kinder sind</td><td>nötig, weil genau nach einer Altersgruppe gefragt ist</td></tr><tr><td>4 Wanderung</td><td>nicht nötig, niemand verlässt die Erde</td><td>nicht nötig, aus demselben Grund</td></tr><tr><td>5 Zahl der Staaten</td><td>nicht nötig, ändert keine Menschenzahl</td><td>nicht nötig, ändert kein Alter</td></tr></table></div>\n<p>Dasselbe System, eine andere Frage, ein anderes Modell.</p>"
+},
+{
+"nr": 5,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Ein Wortmodell mit Daten schreiben",
+"vorn": "<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  ·  Mitglieder eines Fitnessstudios im Jahr 2026</strong></p><p>Ende 2026: 615 Mitglieder</p></div></td><td>Schreiben Sie in Ihren Unterlagen ein Wortmodell zur Frage „Wie viele Mitglieder hat das Studio Ende 2029?“: System, Größen, zwei Annahmen mit Werten aus dem Material und ein weggelassener Einfluss mit Grund.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich die Werte meiner Annahmen aus der Tabelle berechnet?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Weglassen hat einen Grund, der die Frage nennt.</span></label></div>",
+"hinten": "<p>Mehrere Antworten gelten. Tragfähig ist zum Beispiel:</p>\n<div class=\"tab\"><table><tr><th></th><th><strong>Wortmodell</strong></th></tr><tr><td>System</td><td>alle Mitglieder dieses Studios, von Ende 2026 bis Ende 2029</td></tr><tr><td>Größen</td><td>Anmeldungen, Kündigungen</td></tr><tr><td>Annahmen</td><td>1 Jedes Jahr melden sich etwa 305 Menschen an (95 + 60 + 40 + 110), wie 2026. · 2 Jedes Jahr kündigen etwa 290 (70 + 75 + 80 + 65).</td></tr><tr><td>weggelassen</td><td>die Schwankung über das Jahr (wenig Anmeldungen im Sommer), weil nur der Stand am Jahresende gefragt ist</td></tr></table></div>\n<p>Im Modell: jedes Jahr etwa 15 mehr, Ende 2029 also etwa 660 Mitglieder.</p>"
+},
+{
+"nr": 6,
+"niveau": 3,
+"niveau_wort": "Transfer",
+"stichwort": "Zwei Modelle, zwei Zahlen",
+"vorn": "<div class=\"kasten\"><p><strong>MATERIAL  ·  Zwei Modelle für eine Stadt mit 117 000 Einwohnern im Jahr 2025 (Beispielzahlen)</strong></p></div>\n<p>Werten Sie das Material in Ihren Unterlagen aus (Zeitraum 2025 bis 2040):</p>\n<p>(a) Nennen Sie die Annahme, die den Unterschied macht, und prüfen Sie mit einer Rechnung, ob sie den Unterschied von 9 000 Einwohnern erklärt.</p>\n<p>(b) Beurteilen Sie, ob eines der Modelle falsch sein muss, und nennen Sie einen Vergleich, mit dem die Stadt 2030 das passendere Modell erkennt (Tipp: die Zahl, die die Stadt 2030 sicher kennt).</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe mit den Zahlen aus dem Material gerechnet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Urteil in (b) ist begründet.</span></label></div>",
+"hinten": "<p>(a) Die Annahme zu Zu- und Wegzügen: 600 · 15 Jahre = 9 000 = 126 000 − 117 000. Sie erklärt den Unterschied ganz.</p>\n<p>(b) Keines muss falsch sein: Beide gelten unter ihren Annahmen. 2030 vergleicht die Stadt die echte Einwohnerzahl mit beiden Modellen: A erwartet 120 000 (117 000 + 5 · 600), B 117 000. Das ist der Modelltest.</p>"
+}
+]
+}
+]
 }
 ],
 "kurse": {
@@ -1703,6 +1809,12 @@ window.KARTEN = {
 "w13": {
 "name": "W13",
 "lbs": [
+{
+"id": "nw13lb5",
+"ds": [
+1
+]
+},
 {
 "id": "nw13lb2",
 "ds": [
