@@ -1006,6 +1006,345 @@ window.KARTEN = {
 ]
 },
 {
+"id": "b13lb3",
+"titel": "LB3 Neuro- und Muskelphysiologie",
+"fach": "Biologie",
+"ds": [
+{
+"nr": 1,
+"key": "b13lb3-ds1",
+"titel": "Warum zieht das Kind die Hand von der heißen Herdplatte weg, noch bevor es weint?",
+"loesung": [
+{
+"kennung": "1.1 bis 1.3",
+"stichwort": "Aus dem Kopf",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 1.1 kommen Überleben und Nachkommen vor.</span></label></div>",
+"hinten": "<p>1.1 Wer schnell zurückzog, überlebte öfter und hatte deshalb mehr Nachkommen; durch Selektion wurde die Anlage häufiger.</p>\n<p>1.2 Zum Beispiel: Reizbarkeit, Stoffwechsel, Fortpflanzung (auch: Wachstum, Bewegung, Aufbau aus Zellen).</p>\n<div class=\"tab\"><table><tr><th><strong>Sinnesorgan</strong></th><th><strong>Sinn</strong></th></tr><tr><td>Ohr</td><td>Hören (auch Gleichgewicht)</td></tr><tr><td>Nase</td><td>Riechen</td></tr><tr><td>Haut</td><td>Tasten; dazu Temperatur- und Schmerzsinn</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Die Vorfahren lernten das schnelle Zurückziehen und vererbten es. Das stimmt nicht, weil Erlerntes nicht vererbt wird. Fachlich gilt: Wer die erbliche Anlage hatte, überlebte öfter.</p></div>\n<p>Wenn falsch: Antwort Schritt für Schritt mit dieser Karte vergleichen, dann nachfragen.</p>",
+"kontrolle": {
+"frage": "Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "1.1",
+"optionen": [
+{
+"text": "Die Vorfahren lernten, heiße Flächen schnell zu meiden; durch Selektion gaben sie das Gelernte an ihre Kinder weiter.",
+"fehler": "Erlerntes wird vererbt",
+"tipp": "Erlerntes wird nicht vererbt. Wer die erbliche Anlage hatte, überlebte öfter und hatte mehr Nachkommen."
+},
+{
+"text": "Wer schnell zurückzog, überlebte öfter und hatte deshalb mehr Nachkommen; durch Selektion wurde die Anlage häufiger.",
+"richtig": true
+},
+{
+"text": "Die Anlage entstand, weil die Menschen sie zum Überleben brauchten; durch Selektion wurde sie häufiger.",
+"fehler": "Merkmal entsteht, weil es gebraucht wird",
+"tipp": "Kein Merkmal entsteht, weil es gebraucht wird. Die Anlage gab es schon, durch Selektion wurde sie häufiger."
+}
+],
+"frage": "Warum ziehen fast alle die Hand schnell zurück?"
+},
+{
+"etikett": "1.3",
+"optionen": [
+{
+"text": "nur Tasten",
+"fehler": "Haut nur als Tastsinn",
+"tipp": "Die Haut hat außer Tastsinneszellen auch Temperatur- und Schmerzsinneszellen."
+},
+{
+"text": "Tasten; dazu Temperatur- und Schmerzsinn",
+"richtig": true
+},
+{
+"text": "Tasten und Hören",
+"fehler": "Hören der Haut zugeordnet",
+"tipp": "Hören ist der Sinn des Ohrs. Die Haut hat Tast-, Temperatur- und Schmerzsinn."
+}
+],
+"frage": "Sinn der Haut"
+}
+]
+}
+},
+{
+"kennung": "1.5, 1.6 und 1.4",
+"stichwort": "Messen, Fehlerquelle, zurück zum Tipp",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten (1.6).</span></label><label class=\"haken\"><input type=\"checkbox\"><span>1.5: Drei Werte und ein mittlerer Wert stehen da, alle in Sekunden umgerechnet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>1.6: Meine Fehlerquelle verfälscht die Zeit, mein Vorschlag verringert genau sie, mein Urteil hat einen Grund.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Versuch</strong></th><th><strong>1</strong></th><th><strong>2</strong></th><th><strong>3</strong></th><th><strong>mittlerer Wert</strong></th></tr><tr><td>Fallstrecke in cm</td><td>18</td><td>22</td><td>15</td><td>nicht nötig</td></tr><tr><td>Zeit in s</td><td>0,19</td><td>0,21</td><td>0,17</td><td>0,19</td></tr></table></div>\n<p>1.5 Das ist ein Beispiel. Typisch sind 0,15 bis 0,25 s (etwa 11 bis 30 cm Fallstrecke).</p>\n<p>1.6 Tragfähig ist zum Beispiel: Nur drei Versuche: Ein Ausreißer verfälscht den Mittelwert. Verringern: Mehr Versuche machen, Ausreißer wiederholen.</p>\n<p>Auch tragfähig: Der Partner verrät den Moment (Blick, Zucken); ohne Blickkontakt zu einer zufälligen Zeit loslassen.</p>\n<p>Urteil (Beispiel): Meine Messung ist  ☐ eher verlässlich  ☒ eher unsicher, weil …: Es sind nur drei Versuche. Mit Grund gilt auch „eher verlässlich“.</p>\n<p>Nicht trägt: „Ich war abgelenkt“ ohne Vorschlag, wie man das verringert.</p>\n<p>1.4  ☐ A 0,05 s     ☒ B 0,2 s     ☐ C 0,5 s</p>\n<p>Zurück zu 1.4 (Beispiel: Tipp B, gemessen 0,19 s): Mein Tipp lag  ☒ richtig  ☐ daneben  (richtig: Ihr mittlerer Wert liegt Ihrem Tipp am nächsten)</p>\n<p>Wenn falsch: Aufgabe 1.5 noch einmal mit der Umrechnungstabelle auf S. 2.</p>"
+},
+{
+"kennung": "1.7",
+"stichwort": "Adäquater Reiz und Sinneszellen",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Jede Zeile nennt eine Reizart, nicht das Ereignis.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jede Zeile nennt Sinneszellen, nicht das Sinnesorgan.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Situation</strong></th><th><strong>adäquater Reiz</strong></th><th><strong>Sinneszellen</strong></th></tr><tr><td>Das Handy vibriert</td><td>Druck</td><td>Drucksinneszellen der Haut</td></tr><tr><td>Das Telefon klingelt</td><td>Schall</td><td>Hörsinneszellen im Innenohr</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele schreiben beim Telefon „Ohr“. Das stimmt nicht, weil das Ohr das Sinnesorgan ist. Fachlich gilt: Die Sinneszellen sind die Hörsinneszellen im Innenohr.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds1-u1\">1</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Das Telefon klingelt. Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "adäquater Reiz",
+"optionen": [
+{
+"text": "Schall",
+"richtig": true
+},
+{
+"text": "das Klingeln des Telefons",
+"fehler": "Ereignis statt Reizart genannt",
+"tipp": "Das Klingeln ist das Ereignis. Der adäquate Reiz ist die Reizart, die die Sinneszellen erregt: Schall.",
+"uebung": 1
+},
+{
+"text": "Druck",
+"fehler": "Reiz der anderen Situation",
+"tipp": "Druck gehört zum vibrierenden Handy. Beim Klingeln erregt Schall die Sinneszellen.",
+"uebung": 1
+}
+]
+},
+{
+"etikett": "Sinneszellen",
+"optionen": [
+{
+"text": "das Ohr",
+"fehler": "Sinnesorgan statt Sinneszellen",
+"tipp": "Das Ohr ist das Sinnesorgan. Die Sinneszellen darin sind die Hörsinneszellen im Innenohr.",
+"uebung": 1
+},
+{
+"text": "Hörsinneszellen im Innenohr",
+"richtig": true
+},
+{
+"text": "Drucksinneszellen der Haut",
+"fehler": "Sinneszellen der anderen Situation",
+"tipp": "Drucksinneszellen der Haut melden das vibrierende Handy. Schall erregt die Hörsinneszellen im Innenohr.",
+"uebung": 1
+}
+]
+}
+]
+}
+},
+{
+"kennung": "1.8",
+"stichwort": "Legostein: der Fuß zuckt hoch",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Schritt 5 beginnt dort, wo Schritt 4 umschaltet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Schritt 6 nennt den Muskel, der reagiert.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Glied</strong></th><th><strong>Lineal (vorgemacht)</strong></th><th><strong>Legostein</strong></th></tr><tr><td>1 · Reiz</td><td>Licht: der Streifen fällt</td><td>Druck, der Gewebe schädigen kann</td></tr><tr><td>2 · Sinneszellen</td><td>Lichtsinneszellen der Netzhaut</td><td>Schmerzsinneszellen der Fußsohle</td></tr><tr><td>3 · afferente Bahn</td><td>Sehnerv vom Auge zum Gehirn</td><td>von der Fußsohle zum Rückenmark</td></tr><tr><td>4 · ZNS (Umschaltung)</td><td>Gehirn: erkennt, entscheidet</td><td>Rückenmark (der Schmerz wird erst danach im Gehirn bewusst)</td></tr><tr><td>5 · efferente Bahn</td><td>vom Gehirn über das Rückenmark zur Hand</td><td>vom Rückenmark zu den Beugemuskeln des Beins</td></tr><tr><td>6 · Effektor</td><td>Fingermuskeln</td><td>Beugemuskeln des Beins (ebenso richtig: Beinmuskeln)</td></tr><tr><td>7 · Reaktion</td><td>die Finger greifen zu</td><td>der Fuß zuckt hoch</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Das Gehirn schickt den Befehl zum Zurückziehen. Das stimmt nicht, weil die Erregung schon im Rückenmark auf die efferente Bahn umgeschaltet wird. Fachlich gilt: Umgeschaltet wird im Rückenmark; erst danach wird der Schmerz im Gehirn bewusst.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds1-u2\">2</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Legostein: Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "5 efferente Bahn",
+"optionen": [
+{
+"text": "vom Gehirn zu den Beugemuskeln des Beins",
+"fehler": "Gehirn schickt den Befehl",
+"tipp": "Umgeschaltet wird schon im Rückenmark. Von dort läuft die Erregung zu den Beugemuskeln.",
+"uebung": 2
+},
+{
+"text": "vom Rückenmark zu den Beugemuskeln des Beins",
+"richtig": true
+},
+{
+"text": "von der Fußsohle zum Rückenmark",
+"fehler": "Afferente und efferente Bahn vertauscht",
+"tipp": "Von der Fußsohle zum Rückenmark läuft die afferente Bahn. Die efferente führt vom Rückenmark zu den Muskeln.",
+"uebung": 2
+}
+]
+},
+{
+"etikett": "6 Effektor",
+"optionen": [
+{
+"text": "Beugemuskeln des Beins",
+"richtig": true
+},
+{
+"text": "die Haut der Fußsohle",
+"fehler": "Sinnesorgan reagiert selbst",
+"tipp": "Die Haut nimmt den Reiz nur auf. Den Fuß ziehen die Beugemuskeln hoch: Sie sind hier der Effektor.",
+"uebung": 2
+},
+{
+"text": "das Rückenmark",
+"fehler": "ZNS für den Effektor gehalten",
+"tipp": "Das Rückenmark schaltet nur um. Die Bewegung führen die Beugemuskeln des Beins aus: Sie sind der Effektor.",
+"uebung": 2
+}
+]
+}
+]
+}
+},
+{
+"kennung": "1.9",
+"stichwort": "Sicherung in eigenen Worten",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Text nennt Sinneszellen, afferente Bahn, ZNS, efferente Bahn und Effektor in dieser Reihenfolge.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Mein Grund für den schnellen Reflex nennt den Ort der Umschaltung.</span></label></div>",
+"hinten": "<p>Fertige Fassung (wie auf der Folie): Sinneszellen nehmen ihren adäquaten Reiz auf; die Erregung läuft über afferente Bahnen ins ZNS, wird dort umgeschaltet und läuft über efferente Bahnen zum Effektor. Ein Reflex ist schneller, weil schon im Rückenmark umgeschaltet wird: weniger Umschaltstellen, kein Erkennen und Entscheiden im Gehirn.</p>\n<p>Ergänzen Sie Ihre Fassung in einer zweiten Farbe, wo ein Teil fehlt.</p>\n<p>Nicht trägt: „Der Reflex ist schneller, weil man nicht nachdenkt“ ohne den Weg: Gesucht ist der Ort der Umschaltung.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds1-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "1.10 und 1.11",
+"stichwort": "Herdplatte ohne Nachsehen, Querschnitt",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>1.10 a: Alle sieben Kästen im Schema sind gefüllt, umgeschaltet wird im Rückenmark.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>1.10 b: Mehrere Antworten gelten; mein Grund vergleicht Umschaltort und Umschaltstellen mit dem Lineal und sagt, dass der Schmerz erst danach bewusst wird.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>1.11: zwei Kreuze bei der Folge, eines beim Grund.</span></label></div>",
+"hinten": "<p><img src=\"bilder/ba48d41596f16d6b.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,11.5cm)\" loading=\"lazy\"></p>\n<p>1.10 a) Ebenso richtig beim Effektor: Armmuskel.</p>\n<p>1.10 b) Tragfähig ist zum Beispiel: Am Lineal entscheidet das Gehirn, über mehr Umschaltstellen. An der Herdplatte schaltet schon das Rückenmark um; die Hand zuckt, bevor der Schmerz bewusst wird.</p>\n<div class=\"kasten geloest\"><div class=\"klabel\">1.11</div><p><strong>Folge: </strong>Der Fuß  <strong>☒</strong> zuckt  ☐ zuckt nicht      Der Stich ist  ☐ spürbar  <strong>☒</strong> nicht spürbar</p><p><strong>Grund: </strong><strong>☒</strong> 1 Das Rückenmark schaltet um; ins Gehirn kommt keine Erregung.</p><p>☐ 2 Den Befehl zum Zucken schickt nur das Gehirn.</p><p>☐ 3 Die Sinneszellen der Fußsohle melden nichts.</p><p>☐ 4 Die Erregung läuft über einen Umweg ins Gehirn.</p></div>\n<p>Folge: Der Fuß  ☒ zuckt  ☐ zuckt nicht      Der Stich ist  ☐ spürbar  ☒ nicht spürbar</p>\n<p>Grund: ☒ 1 Das Rückenmark schaltet um; ins Gehirn kommt keine Erregung.</p>\n<p>☐ 2 Den Befehl zum Zucken schickt nur das Gehirn.     ☐ 3 Die Sinneszellen der Fußsohle melden nichts.</p>\n<p>☐ 4 Die Erregung läuft über einen Umweg ins Gehirn.</p>\n<p>Wenn falsch: bei 1.10 Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds1-u3\">3</a>, bei 1.11 Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds1-u5\">5</a>.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>1.10: Wärmesinneszellen statt Schmerzsinneszellen.</p><p>1.11: Viele wählen Grund 2. Falsch: Schon das Rückenmark schaltet um; nur das Spüren braucht das Gehirn.</p></div>",
+"kontrolle": {
+"frage": "Was steht in Ihren Unterlagen?",
+"teile": [
+{
+"etikett": "1.10",
+"optionen": [
+{
+"text": "im Gehirn",
+"fehler": "Gehirn schickt den Befehl",
+"tipp": "Schon das Rückenmark schaltet auf die efferente Bahn um. Deshalb zuckt die Hand, bevor der Schmerz bewusst wird.",
+"uebung": 3
+},
+{
+"text": "im Rückenmark",
+"richtig": true
+}
+],
+"frage": "Wo wird an der Herdplatte umgeschaltet?"
+},
+{
+"etikett": "1.10 Sinneszellen",
+"optionen": [
+{
+"text": "Schmerzsinneszellen der Haut",
+"richtig": true
+},
+{
+"text": "Wärmesinneszellen der Haut",
+"fehler": "Hitze für harmlose Wärme gehalten",
+"tipp": "Hitze, die Gewebe schädigt, erregt die Schmerzsinneszellen; Wärmesinneszellen melden harmlose Wärme.",
+"uebung": 3
+},
+{
+"text": "die Haut der Hand",
+"fehler": "Sinnesorgan statt Sinneszellen",
+"tipp": "Die Haut ist das Sinnesorgan. Gefragt sind die Zellen darin, die den Reiz aufnehmen: die Schmerzsinneszellen.",
+"uebung": 3
+}
+],
+"frage": "Welche Sinneszellen erregt die heiße Herdplatte?"
+},
+{
+"etikett": "1.11 Fuß",
+"optionen": [
+{
+"text": "zuckt",
+"richtig": true
+},
+{
+"text": "zuckt nicht",
+"fehler": "Reflex nur über das Gehirn",
+"tipp": "Der Reflexbogen unterhalb der Verletzung ist heil und schaltet im Rückenmark um, also zuckt der Fuß.",
+"uebung": 5
+}
+]
+},
+{
+"etikett": "1.11 Stich",
+"optionen": [
+{
+"text": "spürbar",
+"fehler": "Erregung kommt trotzdem ins Gehirn",
+"tipp": "Spüren braucht den Weg ins Gehirn, und der ist durchtrennt.",
+"uebung": 5
+},
+{
+"text": "nicht spürbar",
+"richtig": true
+}
+]
+},
+{
+"etikett": "1.11 Grund",
+"optionen": [
+{
+"text": "1 Das Rückenmark schaltet um; ins Gehirn kommt keine Erregung.",
+"richtig": true
+},
+{
+"text": "2 Den Befehl zum Zucken schickt nur das Gehirn.",
+"fehler": "Gehirn schickt den Befehl",
+"tipp": "Schon das Rückenmark schaltet auf die efferente Bahn um. Das Gehirn braucht es dafür nicht.",
+"uebung": 5
+},
+{
+"text": "3 Die Sinneszellen der Fußsohle melden nichts.",
+"fehler": "Sinneszellen für ausgefallen gehalten",
+"tipp": "Unterhalb der Verletzung ist alles heil. Die Sinneszellen melden, nur der Weg ins Gehirn ist durchtrennt.",
+"uebung": 5
+},
+{
+"text": "4 Die Erregung läuft über einen Umweg ins Gehirn.",
+"fehler": "Umweg ins Gehirn angenommen",
+"tipp": "Einen Umweg gibt es nicht. Der Weg ins Gehirn ist durchtrennt, deshalb ist der Stich nicht spürbar.",
+"uebung": 5
+}
+]
+}
+]
+}
+}
+],
+"uebung": [
+{
+"nr": 1,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich ordne einer Situation die Sinneszellen und den adäquaten Reiz zu.",
+"vorn": "<p>Nennen Sie in Ihren Unterlagen zu jeder Situation den adäquaten Reiz und die Sinneszellen.</p>\n<p>a) Die Sonne wärmt Ihr Gesicht.</p>\n<p>b) Sie trinken süße Limonade.</p>\n<p>c) Eine Mücke landet auf Ihrem Arm.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Je Situation eine Reizart?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Sinneszellen mit Namen, nicht das Sinnesorgan?</span></label></div>",
+"hinten": "<p>a) Wärme; Wärmesinneszellen der Haut.</p>\n<p>b) gelöster Zucker; Geschmackssinneszellen der Zunge (süß).</p>\n<p>c) leichte Berührung (Druck); Drucksinneszellen der Haut.</p>\n<p>Typischer Fehler: „Zunge“ statt Geschmackssinneszellen. Die Zunge ist das Sinnesorgan.</p>"
+},
+{
+"nr": 2,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich stelle den Weg der Erregung als Reiz-Reaktions-Schema dar.",
+"vorn": "<p>Eine Brennnessel streift Ihre Wade, das Bein zuckt weg.</p>\n<p>Stellen Sie in Ihren Unterlagen das Reiz-Reaktions-Schema als Kette mit Pfeilen dar: Reiz, Sinneszellen, afferente Bahn, ZNS, efferente Bahn, Effektor, Reaktion.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Sieben Glieder in dieser Reihenfolge?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Umschaltort genannt?</span></label></div>",
+"hinten": "<p>Brennhaare reizen die Haut (Reiz, der Gewebe schädigt) → Schmerzsinneszellen der Haut an der Wade → afferente Bahn von der Wade zum Rückenmark → Umschaltung im Rückenmark → efferente Bahn zu den Beinmuskeln → Beinmuskeln ziehen sich zusammen → das Bein zuckt weg.</p>\n<p>Typischer Fehler: Pfeil von der Wade direkt ins Gehirn und von dort zum Muskel. Der Reflex schaltet schon im Rückenmark um.</p>"
+},
+{
+"nr": 3,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich begründe, dass ein Reflex schneller abläuft als eine bewusste Reaktion.",
+"vorn": "<p>Die Ärztin klopft unterhalb der Kniescheibe auf die Sehne. Das Klopfen dehnt Sehne und Oberschenkelmuskel, der Unterschenkel schnellt vor (Kniesehnenreflex). Eine zweite Person mit verbundenen Augen bekommt den Klopfer auf den Handrücken und streckt dann bewusst das Bein.</p>\n<p>Begründen Sie in Ihren Unterlagen in zwei Sätzen, dass der Unterschenkel beim Reflex früher vorschnellt als beim bewussten Strecken.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ort der Umschaltung für beide genannt?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Zahl der Umschaltstellen und Entscheiden im Gehirn verglichen?</span></label></div>",
+"hinten": "<p>Beim Reflex erregt die Dehnung Dehnungssinneszellen im Oberschenkelmuskel; im Rückenmark wird nur einmal umgeschaltet, direkt auf die efferente Bahn zum Oberschenkelmuskel.</p>\n<p>Beim bewussten Strecken läuft die Erregung von der Hand bis ins Gehirn, wird dort erkannt, das Strecken wird entschieden, und die Erregung läuft über viele Umschaltstellen zum Bein: Erkennen, Entscheiden und mehr Umschaltstellen kosten Zeit.</p>\n<p>Typischer Fehler: „Der Reflex ist schneller, weil der Muskel stärker ist.“ Entscheidend sind Umschaltstellen und Entscheiden, nicht der Muskel.</p>"
+},
+{
+"nr": 4,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "adäquater Reiz",
+"vorn": "<div class=\"kasten\"><p><strong>MATERIAL  ·  Beobachtungen am Auge (vereinfacht)</strong></p></div>\n<p>Werten Sie die Tabelle aus: Leiten Sie in Ihren Unterlagen den adäquaten Reiz der Lichtsinneszellen ab und erklären Sie mit der Tabelle die Lichtblitze nach dem Schlag.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich die Stärke der Reize aus der Tabelle als Beleg genutzt?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Gesagt, was das Gehirn aus der Erregung macht?</span></label></div>",
+"hinten": "<p>Adäquater Reiz ist Licht: Schon sehr schwaches Licht erregt die Lichtsinneszellen. Druck erregt sie erst, wenn er sehr stark ist (Schlag, nicht Berühren); Schall erregt sie nicht, auch ein lauter Knall nicht.</p>\n<p>Lichtblitz: Der Schlag erregt die Lichtsinneszellen. Ihre Erregung deutet das Gehirn immer als Licht, egal welcher Reiz sie ausgelöst hat; deshalb sieht man einen Blitz, obwohl kein Licht da ist.</p>\n<p>Typischer Fehler: „Das Auge erzeugt Licht.“ Es entsteht kein Licht, nur Erregung.</p>"
+},
+{
+"nr": 5,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Reiz-Reaktions-Schema",
+"vorn": "<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  ·  Befunde nach einem Nadelstich in die Fußsohle</strong></p></div></td><td>Bei jeder Person ist genau eine Stelle unterbrochen: die afferente Bahn vom Fuß, die efferente Bahn zum Bein oder das Rückenmark oberhalb des Reflexbogens (seit Langem verheilt).<br>Ordnen Sie mit den Befunden jeder Person die unterbrochene Stelle zu und begründen Sie in Ihren Unterlagen jede Zuordnung mit dem Reiz-Reaktions-Schema.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich für jede Person beide Befunde als Beleg genutzt?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Spüren und Zucken getrennt begründet?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Person</strong></th><th><strong>unterbrochen</strong></th><th><strong>weil …</strong></th></tr><tr><td>A</td><td>efferente Bahn</td><td>Die Erregung erreicht das Gehirn (spürt), aber nicht den Beugemuskel (kein Zucken).</td></tr><tr><td>B</td><td>afferente Bahn</td><td>Keine Erregung erreicht das Rückenmark: weder Umschaltung noch Gehirn.</td></tr><tr><td>C</td><td>Rückenmark oberhalb</td><td>Der Reflexbogen ist heil und schaltet um (Zucken); der Weg ins Gehirn fehlt (kein Spüren).</td></tr></table></div>\n<p>Typischer Fehler: „Er spürt nichts, also zuckt der Fuß nicht.“ Spüren braucht den Weg ins Gehirn, Zucken nur den Reflexbogen über das Rückenmark.</p>"
+},
+{
+"nr": 6,
+"niveau": 3,
+"niveau_wort": "Transfer",
+"stichwort": "Reaktionszeit im Alltag",
+"vorn": "<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  ·  Reaktionszeit (Zeile 1: Ihre Messung; Zeilen 2 bis 4: Green 2000)</strong></p><p>Quelle Zeilen 2 bis 4: M. Green (2000), Transportation Human Factors 2, 195 bis 216; gerundet.</p></div></td><td>Ein Auto fährt mit 50 km/h, das sind etwa 14 m je Sekunde.<br>Berechnen Sie in Ihren Unterlagen mit den Zeiten der Tabelle für jede Zeile den Weg bis zum Bremsbeginn. Erklären Sie mit dem Weg der Erregung, dass die Zeit von oben nach unten zunimmt.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Weg = Geschwindigkeit mal Zeit, für jede Zeile der Tabelle?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Erklärung nennt, was im Gehirn zusätzlich passiert?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Situation</strong></th><th><strong>Zeit in s</strong></th><th><strong>Weg bis Bremsbeginn</strong></th></tr><tr><td>Lineal fangen</td><td>0,2</td><td>14 m/s · 0,2 s = 2,8 m</td></tr><tr><td>Signal erwartet</td><td>0,7</td><td>14 m/s · 0,7 s = 9,8 m</td></tr><tr><td>Bremslicht, nicht erwartet</td><td>1,25</td><td>14 m/s · 1,25 s = 17,5 m</td></tr><tr><td>Überraschung</td><td>1,5</td><td>14 m/s · 1,5 s = 21 m</td></tr></table></div>\n<p>Alle vier Reaktionen laufen über das Gehirn, keine ist ein Reflex. Je weniger man das Signal erwartet, desto länger braucht das Gehirn zum Erkennen und Entscheiden; dazu kommt beim Auto der Weg des Fußes vom Gas zur Bremse. Mehr Verarbeitung im Gehirn heißt mehr Zeit. Am Lineal warten Sie auf genau ein bekanntes Signal.</p>\n<p>Typischer Fehler: 50 · 0,2 = 10 m. Die Geschwindigkeit muss erst in m je s umgerechnet werden.</p>"
+}
+]
+}
+]
+},
+{
 "id": "nw13lb2",
 "titel": "LB2 Energieträger",
 "fach": "Naturwissenschaften",
@@ -1791,6 +2130,12 @@ window.KARTEN = {
 "s13": {
 "name": "S13",
 "lbs": [
+{
+"id": "b13lb3",
+"ds": [
+1
+]
+},
 {
 "id": "b13lb2",
 "ds": [
