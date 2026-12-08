@@ -194,7 +194,11 @@ a.textknopf{display:flex;align-items:center;justify-content:center;text-decorati
 <body>
 <main id="app"><p>Karten werden geladen …</p></main>
 <noscript><p>Bitte JavaScript einschalten, sonst lassen sich die Karten nicht anzeigen.</p></noscript>
-<script src="daten.js"></script>
+<script>
+// Daten immer frisch (Lehrkraft 08.12.2026: iPad zeigte die Karten der Stunde nicht): GitHub Pages und Safari halten
+// daten.js sonst bis zu 10 min; der Minutenanhang geht an beiden vorbei, offline liefert der Service Worker den Speicher.
+document.write('<script src="daten.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');
+</script>
 <script src="operatoren.js"></script>
 <script>
 "use strict";
@@ -839,6 +843,25 @@ window.addEventListener("hashchange", ev => {
   route();
 });
 route();
+// Neuer Stand beim Zurückholen (08.12.2026): Die Home-Bildschirm-App am iPad hat keinen Neuladen-Knopf und wird aus
+// dem Speicher fortgesetzt. Beim Zurückholen fragt die Seite die Fassung ab (stand.json, wenige Bytes) und lädt neu,
+// wenn es neue Karten gibt; höchstens alle 30 s, offline still.
+let standGeprueft = 0;
+function standPruefen() {
+  if (!D || !D.version || document.visibilityState !== "visible" || Date.now() - standGeprueft < 30000) return;
+  standGeprueft = Date.now();
+  fetch("stand.json?t=" + Date.now(), {cache: "no-store"})
+    .then(r => r.ok ? r.json() : null)
+    .then(s => {
+      // höchstens einmal je Fassung, falls der Zwischenspeicher von GitHub stand.json schon neu, daten.js noch alt liefert
+      if (!s || !s.version || s.version === D.version || roh.get("karten.neugeladen") === s.version) return;
+      roh.set("karten.neugeladen", s.version);
+      location.reload();
+    })
+    .catch(() => {});
+}
+document.addEventListener("visibilitychange", standPruefen);
+window.addEventListener("pageshow", ev => { if (ev.persisted) standPruefen(); });
 if ("serviceWorker" in navigator && location.protocol === "https:") {
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }

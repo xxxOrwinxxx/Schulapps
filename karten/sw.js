@@ -15,10 +15,13 @@ self.addEventListener("activate", e => e.waitUntil(
     .then(() => self.clients.claim())
 ));
 self.addEventListener("fetch", e => {
-  if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
+  const url = new URL(e.request.url);
+  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  // daten.js?t=… und stand.json?t=… (08.12.2026) unter der Adresse ohne Anhang speichern, sonst wüchse der Speicher
+  const schluessel = url.search ? url.origin + url.pathname : e.request;
   e.respondWith(
     fetch(e.request, {cache: "no-cache"}).then(r => {
-      if (r.ok) { const k = r.clone(); caches.open(CACHE).then(c => c.put(e.request, k)); }
+      if (r.ok) { const k = r.clone(); caches.open(CACHE).then(c => c.put(schluessel, k)); }
       return r;
     }).catch(() => caches.match(e.request, {ignoreSearch: true}))
   );

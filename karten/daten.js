@@ -1,5 +1,6 @@
 window.KARTEN = {
 "stand": "2026-12-08",
+"version": "df7940209641",
 "lbs": [
 {
 "id": "b13lb2",
