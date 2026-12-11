@@ -1,6 +1,6 @@
 window.KARTEN = {
-"stand": "2026-12-10",
-"version": "695103cec6e6",
+"stand": "2026-12-11",
+"version": "6a1138d6747f",
 "lbs": [
 {
 "id": "b13lb2",
@@ -2123,6 +2123,123 @@ window.KARTEN = {
 "hinten": "<p>(a) Die Annahme zu Zu- und Wegzügen: 600 · 15 Jahre = 9 000 = 126 000 − 117 000. Sie erklärt den Unterschied ganz.</p>\n<p>(b) Keines muss falsch sein: Beide gelten unter ihren Annahmen. 2030 vergleicht die Stadt die echte Einwohnerzahl mit beiden Modellen: A erwartet 120 000 (117 000 + 5 · 600), B 117 000. Das ist der Modelltest.</p>"
 }
 ]
+},
+{
+"nr": 2,
+"key": "nw13lb5-ds2",
+"titel": "Warum lag Malthus mit seiner Hunger-Prognose falsch?",
+"loesung": [
+{
+"kennung": "2.1",
+"stichwort": "Aus dem Kopf, Wortmodell",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 2.1 steht je Satz genau ein Kreuz.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Satz im Wortmodell</strong></th><th><strong>steht fest (Stand heute)</strong></th><th><strong>Annahme über die Zukunft</strong></th><th><strong>weggelassen</strong></th></tr><tr><td>1 Auch künftig fährt ein Elektroauto etwa 15 Jahre, bevor es abgemeldet wird.</td><td>☐</td><td>☒</td><td>☐</td></tr><tr><td>2 Anfang 2025 sind gut 1,6 Millionen Elektroautos zugelassen.</td><td>☒</td><td>☐</td><td>☐</td></tr><tr><td>3 Umbauten von Verbrennern zu Elektroautos zählen wir nicht, weil sie sehr selten sind.</td><td>☐</td><td>☐</td><td>☒</td></tr><tr><td>4 2024 wurden rund 380 000 Elektroautos neu zugelassen.</td><td>☒</td><td>☐</td><td>☐</td></tr><tr><td>5 Auch in den nächsten Jahren werden jedes Jahr etwa so viele neu zugelassen wie 2024.</td><td>☐</td><td>☒</td><td>☐</td></tr></table></div>\n<p>Eine Zahl macht noch keine Annahme: Satz 2 und 4 stehen heute schon fest. Eine Annahme legt fest, wie es weitergeht (Satz 1 und 5), auch wenn sie eine Zahl von heute benutzt.</p>\n<p>Wenn falsch: Antwort Schritt für Schritt mit dieser Karte vergleichen, dann nachfragen.</p>"
+},
+{
+"kennung": "2.2",
+"stichwort": "Aus dem Kopf, Kriterium 1 (Energie und Emissionen)",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 2.2 stehen drei Begriffe, die zu Kriterium 1 (Energie und Emissionen) passen.</span></label></div>",
+"hinten": "<p>„Ein nachhaltiges System benötigt für die gewünschte Leistung möglichst wenig Energie und verursacht dabei möglichst geringe Emissionen. Dabei müssen Herstellung, Bereitstellung und Nutzung betrachtet werden.“</p>\n<p>Wenn falsch: Antwort mit dieser Karte vergleichen; Kriterium 1 (Energie und Emissionen) brauchen Sie in 2.8 b.</p>"
+},
+{
+"kennung": "2.4",
+"stichwort": "Hunger-Schleife, Schritte 3 und 4",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe die Minus gezählt und gerade oder ungerade bestimmt.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Schritt 4 sagt etwas über die Bevölkerung, nicht nur über die Art.</span></label></div>",
+"hinten": "<p>① Größen wählen: Bevölkerung, Nahrung pro Kopf, Sterbefälle (vorgegeben)</p>\n<p>② Vorzeichen prüfen: −, −, − (vorgegeben)</p>\n<p>③ Minus zählen, Art bestimmen: 3 Minus, ungerade Zahl: ausgleichend.</p>\n<p>④ Verhalten vorhersagen: Die Bevölkerung nähert sich einer Obergrenze, die von der Nahrung abhängt, ohne darüber hinauszuschießen (Hunger als Grenze).</p>\n<p>So prüfen Sie: Einmal herumgehen. Die Bevölkerung steigt, die Nahrung pro Kopf sinkt, die Sterbefälle steigen, die Bevölkerung sinkt: Die Änderung kommt gebremst zurück.</p>\n<p>Auch richtig bei ④: Die Schleife bremst die Bevölkerung, ohne Überschießen (wie M1).</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u2\">2</a> (Art), bei Schritt 4 Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.5",
+"stichwort": "Plan mit Dünger zeichnen, Vorzeichen setzen",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mein Plan hat vier Pfeile, an jedem ein Vorzeichen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jedes Vorzeichen habe ich mit „Wenn A steigt, dann B …“ geprüft, nicht nach gut oder schlecht.</span></label></div>",
+"hinten": "<p>Ihr Plan hat diese vier Pfeile (Anordnung egal):</p>\n<p><img src=\"bilder/092bfe7b3841199e.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,8.0cm)\" loading=\"lazy\"></p>\n<p>Düngereinsatz →(+) Ernte: mehr Dünger, mehr Ernte.</p>\n<p>Ernte →(+) Nahrung pro Kopf: mehr Ernte, mehr Nahrung pro Kopf.</p>\n<p>Ernte →(−) Getreidepreis: mehr Ernte, niedrigerer Preis.</p>\n<p>Getreidepreis →(+) Zahl der Hungernden: höherer Preis, mehr Hungernde.</p>\n<p>Der Dünger bildet keine neue Rückkopplung (kein Pfeil führt zum Düngereinsatz zurück); er wirkt von außen über die Ernte auf Malthus&#x27; Schleife und verschiebt die Grenze nach oben.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Vorzeichen nach „gut oder schlecht“ statt nach der Richtung gesetzt („Getreidepreis → Hungernde: −, weil Hunger schlecht ist“). Fragen Sie: Wenn A steigt, steigt dann B?</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u1\">1</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.6",
+"stichwort": "Fehler des Mitschülers, Abwärtsspirale der Böden",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe die Schleife einmal herumgegangen.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Begründung nennt die Zahl der Minus, nicht die Mehrheit.</span></label></div>",
+"hinten": "<p>Sein Fehler: Er entscheidet nach der Mehrheit der Vorzeichen (zwei Minus gegen ein Plus). Richtig ist verstärkend: 2 Minus sind eine gerade Zahl. Sinkt die Nahrung pro Kopf, steigt die Übernutzung, die Ernte sinkt, die Nahrung pro Kopf sinkt weiter: Abwärtsspirale, nichts pendelt sich ein.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>„Mehr Minus, also bremst es.“ Es zählt nur, ob die Zahl der Minus gerade oder ungerade ist. Verstärkend kann auch nach unten gehen.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u2\">2</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.7",
+"stichwort": "Schweinezyklus, Verlauf und Wirkung der Verzögerung",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Meine Skizze schneidet die gestrichelte Linie und schwingt um sie.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe erklärt, was die Verzögerung ändert.</span></label></div>",
+"hinten": "<p><img src=\"bilder/c76ae2752cd781c6.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,15.0cm)\" loading=\"lazy\"></p>\n<p>Ebenso richtig: gleich große Ausschläge, oder der Preis steigt am Anfang noch kurz.</p>\n<p>Eine Welle um den Gleichgewichtspreis (schwingt), keine Linie, die sich nur annähert.</p>\n<p>Grund: Die zusätzlichen Schweine kommen erst nach gut einem Jahr auf den Markt. So lange bleibt das Angebot klein und der Preis hoch; dann drückt das große Angebot den Preis unter das Gleichgewicht. Ohne Verzögerung (Hunger-Schleife aus 2.4) nähert sich die Größe dem Zielwert, ohne darüber hinauszuschießen; das tragen Sie in 2.9 ein.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.8 und 2.3",
+"stichwort": "Malthus beurteilen, zurück zur Vorhersage",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In a) nenne ich eine Annahme, die nicht zutraf, und entscheide.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) nenne ich Energie oder Emissionen der Herstellung mit einer Zahl aus M2.</span></label></div>",
+"hinten": "<p>a) Malthus nahm an, dass die Nahrung nur gleichmäßig (arithmetisch) wächst und dass Paare nur in der Not weniger Kinder bekommen; das traf nicht zu, weil Dünger aus dem Haber-Bosch-Verfahren die Ernten stark wachsen ließ (2008 ernährte er etwa die Hälfte der Menschheit) und mit dem Wohlstand die Kinderzahl je Frau sank (M2). Seine Prognose war falsch: Die Bevölkerung wuchs auf das Achtfache, der Anteil der Unterernährten sank (Seite 1). Ob es überhaupt eine Grenze gibt, klären wir in DS5.</p>\n<p>Zurück zu 2.3: Wer „falsch“ getippt hat, hat recht. „Zu früh“ ist nicht widerlegt, aber Malthus&#x27; Grund (Hunger) hat sich nicht bestätigt.</p>\n<p>b) Nach Kriterium 1 (Energie und Emissionen) nicht nachhaltig: Die Ammoniakherstellung (Grundstoff des Düngers) benötigt viel Energie (etwa 2 % der weltweit genutzten Endenergie) und verursacht aus Erdgas CO₂-Emissionen (gut 1 % der energiebedingten). Mehrere Antworten gelten, wenn sie Energie oder Emissionen der Herstellung mit einer Zahl aus M2 nennen. Ebenso richtig: eher nachhaltig, wenn begründet wird, dass etwa 2 % der Endenergie die Hälfte der Menschheit ernähren; dann fehlt aber der Blick auf das Erdgas. Weiterdenken: Wasserstoff aus Strom aus Sonne und Wind könnte das ändern.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u6\">6</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.9",
+"stichwort": "Sicherung, Arten der Rückkopplung im Überblick",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jede Zeile nennt die Zahl der Minus, das Verhalten in Worten und eine Skizze des Verlaufs.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine drei Skizzen unterscheiden sich in der Form; zwei davon haben einen Zielwert.</span></label></div>",
+"hinten": "<p>Fertige Fassung (wie auf der Folie):</p>\n<div class=\"tab\"><table><tr><th><strong>Rückkopplung</strong></th><th><strong>Zahl der Minus (gerade/ungerade)</strong></th><th><strong>Verhalten (in Worten)</strong></th><th><strong>Verlauf (Skizze)</strong></th></tr><tr><td>verstärkend</td><td>gerade (auch 0)</td><td>schaukelt sich auf: wächst oder schrumpft immer schneller</td><td>Skizze 1</td></tr><tr><td>ausgleichend, ohne Verzögerung</td><td>ungerade</td><td>nähert sich einem Zielwert, ohne darüber hinauszuschießen</td><td>Skizze 2</td></tr><tr><td>ausgleichend, mit Verzögerung</td><td>ungerade</td><td>schießt über den Zielwert hinaus und schwingt um ihn</td><td>Skizze 3</td></tr></table></div>\n<p><img src=\"bilder/ab418e4be99c674d.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,14.0cm)\" loading=\"lazy\"></p>\n<p>Ergänzen Sie Ihre Fassung in einer zweiten Farbe, wo ein Teil fehlt.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.10",
+"stichwort": "Ohne Nachsehen, Wirkungsplan, Art und Verhalten",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten (c und d).</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In a) hat jeder Pfeil ein Vorzeichen.</span></label></div>",
+"hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">2.10</div><p>b) Art der Rückkopplung (ankreuzen):</p><p>☐ A verstärkend: mehr Plus als Minus</p><p>☐ B verstärkend: Die Bevölkerung wächst weiter</p><p><strong>☒</strong> C ausgleichend: ungerade Zahl von Minus</p><p>☐ D keine Rückkopplung: Pfeile zeigen nur vorwärts</p></div>\n<p>a)</p>\n<p><img src=\"bilder/87aa7ba4d177600d.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,6.0cm)\" loading=\"lazy\"></p>\n<p>b) ☐ A verstärkend: mehr Plus als Minus     ☐ B verstärkend: Die Bevölkerung wächst weiter</p>\n<p>☒ C ausgleichend: ungerade Zahl von Minus     ☐ D keine Rückkopplung: Pfeile zeigen nur vorwärts</p>\n<p>c) Die Bevölkerung wächst immer langsamer und nähert sich einem Höchstwert, statt sich aufzuschaukeln. Auch richtig: Weil die Kinderzahl erst über Jahrzehnte wirkt (Verzögerung), kann sie über den Höchstwert hinausgehen und danach schrumpfen.</p>\n<p>d) Steigt der Preis, halten die Bauern mehr Zuchtsauen; die zusätzlichen Schweine sind aber erst nach gut einem Jahr schlachtreif. Dann ist das Angebot zu groß, und der Preis fällt unter den Gleichgewichtspreis; nun werden zu wenige Ferkel aufgezogen, und alles läuft umgekehrt. Die ausgleichende Rückkopplung wirkt verzögert und schießt deshalb über das Gleichgewicht hinaus.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>(A) nach der Mehrheit der Vorzeichen entschieden: Ein Minus ist eine ungerade Zahl. (B) Verhalten einer Größe statt Art der Schleife. (D) Pfeil als „danach“ gelesen, Kreis übersehen.</p></div>\n<p>Wenn falsch: bei a Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u1\">1</a>, bei b Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u2\">2</a>, bei c und d Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u3\">3</a>.</p>"
+},
+{
+"kennung": "2.11",
+"stichwort": "Leitfrage, Warum lag Malthus falsch?",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Antwort nennt Dünger und die Kinderzahl als Gründe.</span></label></div>",
+"hinten": "<p>Malthus sah eine verstärkende Rückkopplung über die Geburten und zwei ausgleichende, Hunger und spätere Heirat, die erst greifen, wenn die Nahrung pro Kopf knapp wird. Ihm fehlten der Dünger, der die Nahrung mitwachsen ließ, und dass mit dem Wohlstand die Kinderzahl je Frau sinkt (Minus statt Plus); über diese ausgleichende Rückkopplung nähert sich die Bevölkerung einem Höchstwert, ohne dass Hunger sie begrenzt. Nicht trägt: „Weil es heute genug Essen gibt.“ Dann fehlt, warum (Dünger) und was die Bevölkerung stattdessen bremst (Kinderzahl).</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u2\">2</a>, dann Übungskarte <a class=\"sprung\" href=\"#nw13lb5-ds2-u3\">3</a>.</p>"
+}
+],
+"uebung": [
+{
+"nr": 1,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich zeichne einen Wirkungsplan mit einem Vorzeichen an jedem Pfeil.",
+"vorn": "<p>Pendeln mit dem Auto in einer Großstadt.</p>\n<div class=\"kasten\"><p><strong>MATERIAL  |  Vier Pfeile</strong></p><p>Zahl der Autos → Stau</p><p>Benzinpreis → gefahrene Kilometer</p><p>Stau → Fahrzeit</p><p>Außentemperatur → Heizkosten</p></div>\n<p>Bestimmen Sie für jeden Pfeil im Material das Vorzeichen. Schreiben Sie dazu den Satz „Wenn A steigt, dann B …“ zu Ende, in Ihren Unterlagen.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Haben Sie bei jedem Pfeil zuerst „Wenn A steigt …“ gedacht und nicht „was kommt danach“?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Pfeil</strong></th><th><strong>Wenn A steigt, dann B …</strong></th><th><strong>Vorzeichen</strong></th></tr><tr><td>Zahl der Autos → Stau</td><td>steigt</td><td>+</td></tr><tr><td>Benzinpreis → gefahrene Kilometer</td><td>sinkt</td><td>−</td></tr><tr><td>Stau → Fahrzeit</td><td>steigt</td><td>+</td></tr><tr><td>Außentemperatur → Heizkosten</td><td>sinkt</td><td>−</td></tr></table></div>\n<p>Typischer Fehler: Minus geschrieben, weil etwas „Schlechtes“ passiert (Stau, Fahrzeit). Das Vorzeichen sagt nur die Richtung: Steigt A, steigt B: +.</p>"
+},
+{
+"nr": 2,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich bestimme die Art einer Rückkopplung an der Zahl der Minus in der Schleife.",
+"vorn": "<p>drei Schleifen aus Geld, Heizung und Klima.</p>\n<div class=\"kasten\"><p><strong>MATERIAL  |  Drei Schleifen</strong></p><p><img src=\"bilder/d4bf20cdfadbd552.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,14.3cm)\" loading=\"lazy\"></p></div>\n<p>Bestimmen Sie für jede der drei Schleifen im Material die Art der Rückkopplung. Begründen Sie mit der Zahl der Minus, in Ihren Unterlagen.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Gehen Sie jede Schleife einmal herum. Kommt die Änderung verstärkt oder gebremst zurück?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Schleife</strong></th><th><strong>Zahl der Minus</strong></th><th><strong>Art</strong></th></tr><tr><td>(1) Sparkonto</td><td>0, gerade</td><td>verstärkend</td></tr><tr><td>(2) Heizung mit Thermostat</td><td>1, ungerade</td><td>ausgleichend</td></tr><tr><td>(3) Eis in der Arktis</td><td>2, gerade</td><td>verstärkend</td></tr></table></div>\n<p>Zu (3): Wärmer, weniger Eis, weniger Sonnenlicht wird zurückgestrahlt, noch wärmer: Die Erwärmung verstärkt sich selbst.</p>\n<p>Typischer Fehler: (3) als ausgleichend, weil zwei von drei Pfeilen Minus tragen. Es zählt nur gerade oder ungerade.</p>"
+},
+{
+"nr": 3,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich sage aus der Art der Rückkopplung das Verhalten vorher: aufschaukeln, ohne Überschießen nähern oder schwingen.",
+"vorn": "<p>Drei Alltagsfälle.</p>\n<p><img src=\"bilder/e8ab29bb0bb604a8.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,16.0cm)\" loading=\"lazy\"></p>\n<div class=\"tab\"><table><tr><th><strong>Fall</strong></th><th><strong>Beschreibung</strong></th></tr><tr><td>1 Gerücht</td><td>Je mehr Leute ein Gerücht kennen, desto mehr erzählen es weiter.</td></tr><tr><td>2 Kaffee</td><td>Heißer Kaffee kühlt ab; je wärmer er als der Raum ist, desto schneller.</td></tr><tr><td>3 Dusche</td><td>Das Wasser ist zu kalt, man dreht auf; das warme Wasser kommt erst nach einigen Sekunden durch die lange Leitung.</td></tr></table></div>\n<p>Ordnen Sie jedem Fall die Art der Rückkopplung und einen Verlauf aus dem Material zu, und begründen Sie in einem Halbsatz, in Ihren Unterlagen.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Haben Sie bei der Dusche die Verzögerung beachtet?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Fall</strong></th><th><strong>Art der Rückkopplung</strong></th><th><strong>Verlauf</strong></th><th><strong>Grund</strong></th></tr><tr><td>1 Gerücht</td><td>verstärkend</td><td>B</td><td>mehr Wissende, mehr Weitererzählen, noch mehr Wissende</td></tr><tr><td>2 Kaffee</td><td>ausgleichend, ohne Verzögerung</td><td>C</td><td>nähert sich der Raumtemperatur, schießt nicht darunter</td></tr><tr><td>3 Dusche</td><td>ausgleichend, mit Verzögerung</td><td>A</td><td>man dreht zu weit, weil die Wirkung spät kommt: zu heiß, zurück, zu kalt</td></tr></table></div>\n<p>Typischer Fehler: Kaffee als Schwingung. Ohne Verzögerung schießt nichts über den Zielwert.</p>"
+},
+{
+"nr": 4,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Wirkungsplan prüfen und verbessern",
+"vorn": "<p>Fischerei in einem Meeresgebiet.</p>\n<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  |  Wirkungsplan eines Mitschülers</strong></p><p><img src=\"bilder/6020a42b99b361a5.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,7.7cm)\" loading=\"lazy\"></p><p>Text zum Material: Je mehr Fische im Meer, desto mehr fängt jedes Boot. Hoher Gewinn lockt nach einigen Jahren neue Boote an. Jeder gefangene Fisch fehlt im Meer.</p></div></td><td>Prüfen Sie den Plan im Material mit dem Text. Nennen Sie den falschen Pfeil, verbessern Sie sein Vorzeichen, bestimmen Sie die Art der Rückkopplung und sagen Sie das Verhalten des Fischbestands vorher, in Ihren Unterlagen.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Steht jede Ihrer Aussagen im Text oder im Plan?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Falscher Pfeil</strong></th><th><strong>Richtiges Vorzeichen</strong></th><th><strong>Art der Rückkopplung</strong></th><th><strong>Verhalten des Fischbestands</strong></th></tr><tr><td>Gesamtfang → Fischbestand</td><td>− (jeder gefangene Fisch fehlt im Meer)</td><td>ausgleichend (1 Minus, ungerade)</td><td>schwingt: Weil neue Boote erst nach Jahren kommen (Verzögerung), wird zu lange zu viel gefangen; der Bestand fällt unter das Gleichgewicht, dann lohnt sich das Fischen nicht mehr, Boote verschwinden, der Bestand erholt sich.</td></tr></table></div>\n<p>Typischer Fehler: „Fang → Fischbestand +, weil beides mit Fisch zu tun hat.“ Fragen Sie: Wenn der Gesamtfang steigt, steigt dann der Fischbestand?</p>"
+},
+{
+"nr": 5,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Daten auswerten und Wirkungsplan zeichnen",
+"vorn": "<p>Schneehasen und Luchse in Kanada. Die Hudson&#x27;s Bay Company kaufte Felle von Jägern; die Zahl der Felle gilt als Maß für die Zahl der Tiere.</p>\n<div class=\"kasten\"><p><strong>MATERIAL  |  Felle in Tausend, ausgewählte Jahre (Hudson&#x27;s Bay Company, nach Odum 1953)</strong></p></div>\n<p>Werten Sie das Material aus, in Ihren Unterlagen.</p>\n<p>(a) Bestimmen Sie die Jahre, in denen die Hasen und die Luchse ihren Höchststand hatten.</p>\n<p>(b) Zeichnen Sie einen Wirkungsplan mit Hasen und Luchsen (Luchse fressen Hasen), markieren Sie die Verzögerung mit ‖ und bestimmen Sie die Art der Rückkopplung.</p>\n<p>(c) Erklären Sie mit (a) das Schwanken beider Zahlen.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Haben Sie in (c) die Jahreszahlen aus der Tabelle benutzt?</span></label></div>",
+"hinten": "<p>(a) Hasen: 1903 und 1913. Luchse: 1904 und 1915, jeweils ein bis zwei Jahre später.</p>\n<p>(b)</p>\n<p><img src=\"bilder/f593a5be3d7367a8.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,9.5cm)\" loading=\"lazy\"></p>\n<p>1 Minus: ausgleichend.</p>\n<p>(c) Die Hasen hatten 1903 und 1913 ihren Höchststand, die Luchse erst 1904 und 1915: Die Luchse vermehren sich erst mit Verzögerung, wenn es viele Hasen gibt. Wenn es viele Luchse gibt, ist die Zahl der Hasen schon am Sinken, die Luchse fressen sie unter den Ausgangswert; danach hungern die Luchse, und die Hasen erholen sich. Ausgleichend mit Verzögerung heißt schwingen.</p>\n<p>Typischer Fehler: Hasen und Luchse als zwei getrennte Kurven ohne Pfeil gedeutet. Der Versatz der Höchststände zeigt die Verzögerung.</p>"
+},
+{
+"nr": 6,
+"niveau": 3,
+"niveau_wort": "Transfer",
+"stichwort": "Prognose beurteilen",
+"vorn": "<p>Eine zweite berühmte Hunger-Prognose.</p>\n<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL  |  Ehrlichs Hunger-Prognose und Indien</strong></p><p>Paul Ehrlich, US-Biologe, schrieb 1968 im Buch „The Population Bomb“ sinngemäß: „In den 1970er-Jahren werden Hunderte Millionen Menschen verhungern, egal was wir jetzt tun.“</p><p>Quelle: UN World Population Prospects 2024; FAO (FAOSTAT). Grund für die höheren Ernten: neue Weizensorten, Dünger und Bewässerung („Grüne Revolution“).</p></div></td><td>Beurteilen Sie Ehrlichs Prognose mit dem Material, in Ihren Unterlagen.<br>(a) Berechnen Sie für Bevölkerung und Ernte je Hektar den Faktor des Anstiegs von 1961 bis 2000, auf eine Nachkommastelle.<br>(b) Nennen Sie den Pfeil, dessen Wirkung Ehrlich unterschätzt hat, mit Vorzeichen.<br>(c) Beurteilen Sie seine Prognose in zwei Sätzen.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Steht in (c) eine Zahl aus dem Material?</span></label></div>",
+"hinten": "<p>(a) Bevölkerung: 1 060 Millionen : 450 Millionen ≈ 2,4-fach. Ernte je Hektar: 2,78 t : 0,85 t ≈ 3,3-fach.</p>\n<p>(b) Neue Sorten, Dünger und Bewässerung → Ernte je Hektar (+); über Ernte → Nahrung pro Kopf (+) hebt das die Grenze an.</p>\n<p>(c) Die Prognose war falsch: Die Ernte je Hektar wuchs mit etwa dem 3,3-Fachen schneller als die Bevölkerung (etwa 2,4-fach). Wie Malthus nahm Ehrlich an, dass die Nahrung kaum mitwächst; diese Annahme traf nicht zu.</p>\n<p>Typischer Fehler: „Ehrlich lag falsch, weil weniger Menschen geboren wurden.“ Die Bevölkerung Indiens hat sich mehr als verdoppelt; entscheidend war die Ernte.</p>"
+}
+]
 }
 ]
 }
@@ -2158,6 +2275,7 @@ window.KARTEN = {
 {
 "id": "nw13lb5",
 "ds": [
+2,
 1
 ]
 },
