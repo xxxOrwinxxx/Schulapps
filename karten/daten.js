@@ -1,6 +1,6 @@
 window.KARTEN = {
 "stand": "2026-12-15",
-"version": "695103cec6e6",
+"version": "9878c37cf6fa",
 "lbs": [
 {
 "id": "b13lb2",
@@ -1342,6 +1342,214 @@ window.KARTEN = {
 "hinten": "<div class=\"tab\"><table><tr><th><strong>Situation</strong></th><th><strong>Zeit in s</strong></th><th><strong>Weg bis Bremsbeginn</strong></th></tr><tr><td>Lineal fangen</td><td>0,2</td><td>14 m/s · 0,2 s = 2,8 m</td></tr><tr><td>Signal erwartet</td><td>0,7</td><td>14 m/s · 0,7 s = 9,8 m</td></tr><tr><td>Bremslicht, nicht erwartet</td><td>1,25</td><td>14 m/s · 1,25 s = 17,5 m</td></tr><tr><td>Überraschung</td><td>1,5</td><td>14 m/s · 1,5 s = 21 m</td></tr></table></div>\n<p>Alle vier Reaktionen laufen über das Gehirn, keine ist ein Reflex. Je weniger man das Signal erwartet, desto länger braucht das Gehirn zum Erkennen und Entscheiden; dazu kommt beim Auto der Weg des Fußes vom Gas zur Bremse. Mehr Verarbeitung im Gehirn heißt mehr Zeit. Am Lineal warten Sie auf genau ein bekanntes Signal.</p>\n<p>Typischer Fehler: 50 · 0,2 = 10 m. Die Geschwindigkeit muss erst in m je s umgerechnet werden.</p>"
 }
 ]
+},
+{
+"nr": 2,
+"key": "b13lb3-ds2",
+"titel": "Wie ist eine Nervenzelle gebaut, die ein Signal vom Rückenmark bis in den Fuß trägt?",
+"loesung": [
+{
+"kennung": "2.1 bis 2.3",
+"stichwort": "Aus dem Kopf, Herdplatte, Umschaltung, Selektion",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Ich habe ohne Unterlagen geantwortet.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In 2.1 steht in jeder Zeile ein Glied beim Kind.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Glied</strong></th><th><strong>Kind an der Herdplatte</strong></th></tr><tr><td>Sinneszellen</td><td>Schmerzsinneszellen der Haut</td></tr><tr><td>afferente Bahn</td><td>vom Finger zum Rückenmark</td></tr><tr><td>Umschaltung</td><td>Rückenmark</td></tr><tr><td>efferente Bahn</td><td>vom Rückenmark zum Armmuskel</td></tr><tr><td>Effektor</td><td>Beugemuskel des Arms</td></tr></table></div>\n<p>Wärmesinneszellen: nah dran; den Rückzug lösen die Schmerzsinneszellen aus, weil die Hitze das Gewebe schädigt.</p>\n<p>2.2 Der Roboter hat einen Rechner für alles; beim Kind schaltet das Rückenmark um, die Erregung erreicht das Gehirn erst danach. Ebenso richtig: Beim Kind schalten lebende Nervenzellen um, beim Roboter ein Rechner mit Programm.</p>\n<p>2.3</p>\n<p>☐ A Die Kalmare bildeten dicke Nervenfasern, damit sie schneller fliehen können.</p>\n<p>☐ B Die Kalmare übten die Flucht und vererbten die dicker gewordenen Nervenfasern.</p>\n<p>☒ C Kalmare mit erblich dickeren Nervenfasern flohen schneller und hatten mehr Nachkommen.</p>\n<p>A erklärt mit Absicht, B mit Übung; vererbt wird aber nur, was schon in den Erbanlagen steckt.</p>\n<p>Wenn falsch: Antwort mit dieser Karte vergleichen, dann nachfragen.</p>",
+"kontrolle": {
+"frage": "Vergleichen Sie mit Ihren Unterlagen und kreuzen Sie an.",
+"teile": [
+{
+"etikett": "2.1 Umschaltung beim Kind",
+"optionen": [
+{
+"text": "Gehirn",
+"fehler": "Umschaltung im Gehirn statt im Rückenmark",
+"tipp": "Beim Reflex an der Herdplatte schaltet schon das Rückenmark um; das Gehirn erfährt es erst danach (DS1)."
+},
+{
+"text": "Rückenmark",
+"richtig": true
+},
+{
+"text": "Schmerzsinneszellen der Haut",
+"fehler": "Sinneszellen mit Umschaltung verwechselt",
+"tipp": "Die Schmerzsinneszellen nehmen den Reiz auf. Umgeschaltet wird im ZNS (Gehirn und Rückenmark), beim Reflex im Rückenmark."
+}
+]
+},
+{
+"etikett": "2.3 Kalmare",
+"optionen": [
+{
+"text": "Die Kalmare bildeten dicke Nervenfasern, damit sie schneller fliehen können.",
+"fehler": "Merkmal entsteht mit Absicht",
+"tipp": "Kein Tier bildet ein Merkmal mit Absicht. Wer erblich dickere Nervenfasern hatte, floh schneller und hatte mehr Nachkommen."
+},
+{
+"text": "Die Kalmare übten die Flucht und vererbten die dicker gewordenen Nervenfasern.",
+"fehler": "Erlerntes wird vererbt",
+"tipp": "Was ein Tier durch Übung erwirbt, steht nicht in den Erbanlagen und wird nicht vererbt."
+},
+{
+"text": "Kalmare mit erblich dickeren Nervenfasern flohen schneller und hatten mehr Nachkommen.",
+"richtig": true
+}
+]
+}
+]
+}
+},
+{
+"kennung": "2.5",
+"stichwort": "Nervenzelle in drei Schritten zeichnen und beschriften",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Meine Zeichnung hat Zellkörper, Fortsätze und Hülle.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Alle sieben Teile sind beschriftet.</span></label></div>",
+"hinten": "<p><img src=\"bilder/8cba1f92109ba02a.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,15.0cm)\" loading=\"lazy\"></p>\n<p>Ihre Zeichnung muss nicht so aussehen; wichtig sind die sieben Teile an der richtigen Stelle.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Myelinscheide als Teil des Axons gezeichnet: Sie besteht aus eigenen Hüllzellen, die sich um das Axon wickeln; dazwischen liegen die Schnürringe.</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u1\">1</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.6",
+"stichwort": "Struktur passt zur Funktion",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten: Prüfen Sie, ob Ihre Zeilen Bau und Aufgabe enthalten.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Jede Zeile verbindet Bau und Aufgabe mit „Weil …, kann …“.</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Teil</strong></th><th><strong>Struktur passt zur Funktion: „Weil … (Bau), kann … (Aufgabe)“</strong></th></tr><tr><td>Axon</td><td>Weil das Axon ein einziger, bis etwa 1 m langer Fortsatz ist, kann es die Erregung ohne Umschaltstelle vom Rückenmark bis in den Fuß leiten.</td></tr><tr><td>Endknöpfchen</td><td>Weil das Axon sich am Ende verzweigt und viele Endknöpfchen trägt, kann es die Erregung an viele Muskelfasern zugleich weitergeben.</td></tr></table></div>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: „Das Axon ist lang, damit es bis in den Fuß reicht.“ Das stimmt nicht, weil eine Zelle nichts will. Fachlich gilt: Weil es so lang ist, kann es …</p></div>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u2\">2</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.7 und 2.4",
+"stichwort": "Nerv oder Nervenzelle, zurück zum Tipp",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>In a) nenne ich, was im Nerv liegt.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>In b) ist in jeder Zeile genau ein Kreuz und ein Grund.</span></label></div>",
+"hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">2.4</div><p>☐ A eine riesige Nervenzelle      <strong>☒</strong> B ein Bündel vieler Nervenfasern      ☐ C ein hohler Schlauch</p></div>\n<div class=\"kasten geloest\"><div class=\"klabel\">2.7</div><p>Sie gehört zur   ☐ afferenten Bahn   <strong>☒</strong> efferenten Bahn</p><p>Ihr Zellkörper liegt   ☐ im Gehirn   <strong>☒</strong> im Rückenmark   ☐ im Fuß</p></div>\n<p>a) Im Nerv liegen viele Axone in Bündeln nebeneinander, dazu Hüllen und Blutgefäße. Jedes Axon gehört zu einer eigenen Nervenzelle; der Nerv ist also ein Bündel, keine Zelle.</p>\n<p>b) Sie gehört zur ☐ afferenten Bahn ☒ efferenten Bahn</p>\n<p>Ihr Zellkörper liegt ☐ im Gehirn ☒ im Rückenmark ☐ im Fuß</p>\n<p>Grund: Sie leitet die Erregung vom Rückenmark weg zum Muskel.</p>\n<div class=\"kasten fehler\"><div class=\"klabel\">⚠ Typischer Fehler</div><p>Viele denken: Der Nerv ist eine lange Zelle. Das stimmt nicht, weil im Nerv Tausende Axone liegen, jedes dünner als ein Haar. Fachlich gilt: Ein Nerv ist ein Bündel aus Axonen.</p></div>\n<p>Zurück zu 2.4: ☐ A eine riesige Nervenzelle ☒ B ein Bündel vieler Nervenfasern ☐ C ein hohler Schlauch. Jede Faser gehört zu einer eigenen Nervenzelle. Vergleichen Sie mit Ihrem Tipp.</p>\n<p>Wenn falsch: a) erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u3\">3</a>, b) erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u4\">4</a>, dann weiter.</p>",
+"kontrolle": {
+"frage": "Vergleichen Sie mit Ihren Unterlagen und kreuzen Sie an.",
+"teile": [
+{
+"etikett": "Der Ischiasnerv ist",
+"optionen": [
+{
+"text": "eine riesige Nervenzelle",
+"fehler": "Nerv und Nervenzelle gleichgesetzt",
+"tipp": "Abb. 1 auf M1 zeigt im Nerv viele quer geschnittene Axone in Bündeln. Jedes gehört zu einer eigenen Nervenzelle."
+},
+{
+"text": "ein Bündel vieler Nervenfasern",
+"richtig": true
+},
+{
+"text": "ein hohler Schlauch",
+"fehler": "Nerv als Kabel oder Rohr",
+"tipp": "Im Nerv liegen Axone, Hüllen und Blutgefäße, kein Hohlraum."
+}
+]
+},
+{
+"etikett": "Zellkörper der Nervenzelle zum Fußmuskel",
+"optionen": [
+{
+"text": "im Gehirn",
+"fehler": "Gehirn als Ort jedes Zellkörpers",
+"tipp": "Die Nervenzelle zum Fußmuskel gehört zur efferenten Bahn vom Rückenmark weg; ihr Zellkörper liegt im Rückenmark."
+},
+{
+"text": "im Rückenmark",
+"richtig": true
+},
+{
+"text": "im Fuß",
+"fehler": "Zellkörper am Muskel vermutet",
+"tipp": "Im Fuß liegen die Endknöpfchen des Axons. Der Zellkörper liegt am anderen Ende, im Rückenmark."
+}
+]
+}
+]
+}
+},
+{
+"kennung": "2.8",
+"stichwort": "Sicherung, Neuron, Nerv, Struktur und Funktion",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Mehrere Antworten gelten: Prüfen Sie, ob Ihre Fassung Neuron und Nerv trennt.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Meine Fassung nennt ein Beispiel für Bau und Aufgabe.</span></label></div>",
+"hinten": "<p>Fertige Fassung (wie auf der Folie): Ein Neuron ist eine einzelne Zelle mit Dendriten, Zellkörper und Axon; ein Nerv ist ein Bündel aus den Axonen vieler Neurone. Der Bau eines Teils passt zu seiner Aufgabe, zum Beispiel: Was Erregung von vielen Zellen aufnimmt, ist stark verzweigt.</p>\n<p>Ergänzen Sie Ihre Fassung in einer zweiten Farbe, wo ein Teil fehlt.</p>\n<p>Auch tragfähig als Beispiel: Was Erregung weit leitet, ist lang und umhüllt.</p>\n<p>Nicht trägt: „Ein Nerv ist eine lange Nervenzelle“: Im Nerv liegen die Axone vieler Zellen.</p>\n<p>Wenn falsch: erst Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u3\">3</a>, dann weiter.</p>"
+},
+{
+"kennung": "2.9",
+"stichwort": "Ohne Nachsehen, Neuron",
+"vorn": "<p><em>Erst fertig bearbeiten, dann aufdecken. Korrigieren Sie in Ihren Unterlagen in einer anderen Farbe: So sehen Sie später Ihre Übungsstellen.</em></p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>a) Alle sieben Teile stehen am richtigen Ort.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>b) Mehrere Antworten gelten: Für jedes der drei Teile stehen Bau und Aufgabe.</span></label><label class=\"haken\"><input type=\"checkbox\"><span>c) Ein Kreuz.</span></label></div>",
+"hinten": "<div class=\"kasten geloest\"><div class=\"klabel\">2.9</div><p>☐ A Es ist der ganze Armnerv: eine einzige Zelle vom Rückenmark bis in die Hand.</p><p><strong>☒</strong> B Es gehört zur efferenten Bahn; sein Axon liegt mit vielen anderen im Armnerv.</p><p>☐ C Es gehört zur afferenten Bahn; es meldet die Hitze von der Haut ans Rückenmark.</p><p>☐ D Es ist die Umschaltstelle; sein Zellkörper liegt im Gehirn und entscheidet dort.</p></div>\n<p><img src=\"bilder/152bfe8d259bb086.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,11.0cm)\" loading=\"lazy\"></p>\n<p>b) Tragfähig ist zum Beispiel: Die verzweigten Dendriten nehmen Erregung von vielen Zellen auf. Das einzige, bis 1 m lange Axon leitet sie ohne Umschaltstelle bis zum Muskel. Die vielen Endknöpfchen geben sie an viele Muskelfasern zugleich weiter.</p>\n<p>c)</p>\n<p>☐ A Es ist der ganze Armnerv: eine einzige Zelle vom Rückenmark bis in die Hand.</p>\n<p>☒ B Es gehört zur efferenten Bahn; sein Axon liegt mit vielen anderen im Armnerv.</p>\n<p>☐ C Es gehört zur afferenten Bahn; es meldet die Hitze von der Haut ans Rückenmark.</p>\n<p>☐ D Es ist die Umschaltstelle; sein Zellkörper liegt im Gehirn und entscheidet dort.</p>\n<p>A verwechselt Nerv und Nervenzelle; C ist die Bahn zum Rückenmark hin; D: Beim Reflex schaltet das Rückenmark um.</p>\n<p>Wenn falsch: bei A Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u3\">3</a>, bei C oder D Übungskarte <a class=\"sprung\" href=\"#b13lb3-ds2-u4\">4</a>.</p>",
+"kontrolle": {
+"frage": "Vergleichen Sie mit Seite 4 und kreuzen Sie an.",
+"teile": [
+{
+"etikett": "2.9 c Das Neuron zum Beugemuskel des Arms",
+"optionen": [
+{
+"text": "ist der ganze Armnerv: eine einzige Zelle vom Rückenmark bis in die Hand.",
+"fehler": "Nerv und Nervenzelle gleichgesetzt",
+"tipp": "Ein Nerv ist ein Bündel aus den Axonen vieler Nervenzellen. Übungskarte 3."
+},
+{
+"text": "gehört zur efferenten Bahn; sein Axon liegt mit vielen anderen im Armnerv.",
+"richtig": true
+},
+{
+"text": "gehört zur afferenten Bahn; es meldet die Hitze von der Haut ans Rückenmark.",
+"fehler": "afferent und efferent vertauscht",
+"tipp": "Afferent heißt zum ZNS (Gehirn und Rückenmark) hin. Ein Neuron, das den Muskel erregt, leitet vom Rückenmark weg: efferent."
+},
+{
+"text": "ist die Umschaltstelle; sein Zellkörper liegt im Gehirn und entscheidet dort.",
+"fehler": "Umschaltung beim Reflex im Gehirn",
+"tipp": "Beim Reflex an der Herdplatte schaltet das Rückenmark um, nicht das Gehirn."
+}
+]
+}
+]
+}
+}
+],
+"uebung": [
+{
+"nr": 1,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich beschrifte die Skizze eines Neurons.",
+"vorn": "<p>Nennen Sie zu jeder Beschreibung das Teil einer Nervenzelle.</p>\n<p>(a) kegelförmiger Übergang vom Zellkörper zum Axon</p>\n<p>(b) kurze Lücke zwischen zwei Hüllzellen</p>\n<p>(c) Enden der Verzweigungen des Axons, die die Erregung weitergeben</p>\n<p>(d) kurze, stark verzweigte Fortsätze am Zellkörper</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich Fachbegriffe statt Umschreibungen benutzt?</span></label></div>",
+"hinten": "<p>(a) Axonhügel</p>\n<p>(b) Schnürring</p>\n<p>(c) Endknöpfchen</p>\n<p>(d) Dendriten</p>"
+},
+{
+"nr": 2,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich verknüpfe bei Dendriten, Axon und Endknöpfchen Struktur und Funktion.",
+"vorn": "<p>Purkinje-Zellen im Kleinhirn haben einen riesigen, fächerartig verzweigten Dendritenbaum; an ihm setzen bis zu 200 000 andere Nervenzellen an. Erläutern Sie mit „Weil …, kann …“ den Zusammenhang von Bau und Aufgabe.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Steht in meinem Satz der Bau und die Aufgabe?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Kein „damit“, kein „um zu“?</span></label></div>",
+"hinten": "<p>Weil der Dendritenbaum so stark verzweigt ist, kann die Zelle Erregung von sehr vielen Nervenzellen zugleich aufnehmen.</p>"
+},
+{
+"nr": 3,
+"niveau": 1,
+"niveau_wort": "Grundlagen",
+"stichwort": "Ich unterscheide Nerv und Nervenzelle und ordne ein Neuron einer Bahn im Schema zu.",
+"vorn": "<div class=\"tab\"><table><tr><td><div class=\"kasten\"><p><strong>MATERIAL: Querschnitt durch einen Nerv (Ausschnitt)</strong></p><p><img src=\"bilder/913507369a3d6966.png\" alt=\"Abbildung der Karte\" style=\"max-width:min(100%,6.2cm)\" loading=\"lazy\"></p><p>Im Armnerv liegen nebeneinander Axone, die zum Rückenmark hin leiten, und Axone, die vom Rückenmark weg leiten.</p></div></td><td>Ein Unfall durchtrennt den Nerv eines Arms. Danach spürt die Hand nichts mehr und lässt sich nicht mehr bewegen. Begründen Sie mit dem Material, dass beides zugleich ausfällt.</td></tr></table></div>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Nenne ich, was im Nerv liegt?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Nenne ich beide Bahnen?</span></label></div>",
+"hinten": "<p>Im Nerv liegen die Axone vieler Nervenzellen nebeneinander: afferente, die von der Haut melden, und efferente, die zu den Muskeln leiten. Wird der Nerv durchtrennt, fallen beide Bahnen aus: Gefühl und Bewegung.</p>"
+},
+{
+"nr": 4,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Neuron in eine Bahn einordnen",
+"vorn": "<div class=\"kasten\"><p><strong>MATERIAL: Zwei Nervenzellen beim Tritt auf einen Legostein</strong></p></div>\n<p>Ein Fuß tritt auf einen Legostein, das Bein zuckt hoch. Ordnen Sie jede Nervenzelle im Material einer Bahn zu und begründen Sie kurz.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich auf die Richtung geachtet: zum Rückenmark hin oder vom Rückenmark weg?</span></label></div>",
+"hinten": "<p>(a) afferente Bahn: Sie leitet die Erregung von der Haut zum ZNS (Gehirn und Rückenmark) hin.</p>\n<p>(b) efferente Bahn: Sie leitet die Erregung vom ZNS weg zum Effektor.</p>"
+},
+{
+"nr": 5,
+"niveau": 2,
+"niveau_wort": "Vertiefung",
+"stichwort": "Bau der Nervenzelle prüfen",
+"vorn": "<div class=\"kasten\"><p><strong>MATERIAL: Beschreibung einer Mitschülerin</strong></p></div>\n<p>Prüfen Sie jede Aussage im Material: Notieren Sie richtig oder falsch und berichtigen Sie die falschen.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Habe ich jede Aussage beurteilt?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Steht bei jeder falschen eine Berichtigung?</span></label></div>",
+"hinten": "<div class=\"tab\"><table><tr><th><strong>Nr.</strong></th><th><strong>Urteil und Berichtigung</strong></th></tr><tr><td>1</td><td>falsch: Dendriten nehmen Erregung auf; zum Muskel leiten Axon und Endknöpfchen.</td></tr><tr><td>2</td><td>falsch: Stark verzweigt am Zellkörper sind die Dendriten; das Axon ist ein einziger langer Fortsatz, der sich erst am Ende verzweigt.</td></tr><tr><td>3</td><td>falsch: Die Myelinscheide besteht aus eigenen Hüllzellen, die sich um das Axon wickeln.</td></tr><tr><td>4</td><td>richtig.</td></tr></table></div>"
+},
+{
+"nr": 6,
+"niveau": 3,
+"niveau_wort": "Transfer",
+"stichwort": "Mensch und Maschine vergleichen",
+"vorn": "<div class=\"kasten\"><p><strong>MATERIAL: Kabel im Roboterarm</strong></p><p>Im Arm des Roboters verbindet ein Kabel den Temperatursensor mit dem Steuerrechner. Im Kabel liegen viele Kupferdrähte nebeneinander, jeder mit eigener Isolierung, alle zusammen in einem Mantel. Der Strom fließt durch das Metall der Drähte.</p></div>\n<p>Vergleichen Sie das Kabel im Material mit einem Nerv: Nennen Sie eine Gemeinsamkeit im Bau und einen Unterschied.</p>\n<div class=\"kasten pruefen\"><div class=\"klabel\">✓ So prüfen Sie sich, bevor Sie aufdecken</div><label class=\"haken\"><input type=\"checkbox\"><span>Nenne ich eine Gemeinsamkeit im Bau?</span></label><label class=\"haken\"><input type=\"checkbox\"><span>Nenne ich einen Unterschied?</span></label></div>",
+"hinten": "<p>Gemeinsam: Viele dünne Leiter liegen nebeneinander, viele davon einzeln umhüllt (Drähte mit Isolierung, Axone mit Myelinscheide), alle zusammen in einer Hülle.</p>\n<p>Unterschied: Jedes Axon ist Teil einer lebenden Zelle, die es über den Zellkörper versorgt; ein Draht ist totes Metall. Die Erregung läuft auch anders als Strom im Draht; wie, klären die nächsten Stunden.</p>"
+}
+]
 }
 ]
 },
@@ -2134,6 +2342,7 @@ window.KARTEN = {
 {
 "id": "b13lb3",
 "ds": [
+2,
 1
 ]
 },
