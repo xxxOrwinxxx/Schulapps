@@ -1,5 +1,5 @@
 window.KARTEN = {
-"stand": "2026-12-16",
+"stand": "2026-12-17",
 "version": "9878c37cf6fa",
 "lbs": [
 {
